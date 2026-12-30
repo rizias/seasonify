@@ -1,0 +1,14 @@
+{
+  "speciesId": "insect.monarch-butterfly",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [66.0, 72.0],
+  "scale": 2.2,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "glide-neutral", "wingPhase": 0.0 },
+    { "phase": 1, "label": "upstroke-full", "wingPhase": 0.196 },
+    { "phase": 2, "label": "mid-stroke", "wingPhase": 0.39 },
+    { "phase": 3, "label": "downstroke", "wingPhase": 0.589 }
+  ]
+}

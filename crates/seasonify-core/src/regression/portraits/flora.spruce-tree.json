@@ -1,0 +1,14 @@
+{
+  "speciesId": "flora.spruce-tree",
+  "canvasSizePx": [128, 128],
+  "dpi": 136,
+  "anchorPx": [64.0, 110.0],
+  "scale": 1.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "lights-cycle-0", "animPhase": 0.0 },
+    { "phase": 1, "label": "lights-cycle-1", "animPhase": 0.8 },
+    { "phase": 2, "label": "lights-cycle-2", "animPhase": 1.6 },
+    { "phase": 3, "label": "lights-cycle-3", "animPhase": 2.5 }
+  ]
+}

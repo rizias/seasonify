@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to this project will be documented in this file. The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+- Portable 60 Hz Windows 10/11 desktop overlay with a built-in tray control panel.
+- Snow, rain, leaves, live city weather, window and taskbar effects, and holiday decor.
+- Focus mode frosting inactive monitors and the area around the active window.
+- Built-in and hot-reloadable content packs with English and Russian interface support.

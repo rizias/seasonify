@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 3,
+  "packId": "glider-arena",
+  "kind": "world",
+  "names": {
+    "en": "Lowwind Circuit",
+    "ru": "Гонка над землёй"
+  },
+  "version": "3.0.0",
+  "regions": [
+    "*"
+  ],
+  "seasons": [
+    "winter",
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    {
+      "id": "glider",
+      "descriptions": {
+        "en": "Glider",
+        "ru": "Планер"
+      }
+    },
+    {
+      "id": "mechanoid",
+      "descriptions": {
+        "en": "Mechanoid",
+        "ru": "Механоид"
+      }
+    },
+    {
+      "id": "team:red",
+      "descriptions": {
+        "en": "Ember squad",
+        "ru": "Отряд углей"
+      }
+    },
+    {
+      "id": "team:blue",
+      "descriptions": {
+        "en": "Rain squad",
+        "ru": "Отряд дождя"
+      }
+    }
+  ],
+  "particles": [
+    {
+      "id": "arena.spark",
+      "shape": { "kind": "spark" },
+      "sizeDip": [1, 2],
+      "colors": [
+        "#FFDC77",
+        "#FA6329",
+        "#FFF5DD"
+      ],
+      "lifetimeSec": [0.2, 0.4],
+      "gravityDipS2": 80,
+      "drag": 0.6
+    },
+    {
+      "id": "arena.explosion",
+      "shape": { "kind": "dot" },
+      "sizeDip": [2, 5],
+      "colors": [
+        "#FFDC77",
+        "#FA6329",
+        "#FFF5DD"
+      ],
+      "lifetimeSec": [0.3, 0.8],
+      "gravityDipS2": 80,
+      "drag": 0.6
+    }
+  ],
+  "rigs": [
+    {
+      "id": "arena.wing",
+      "defaultPalette": {
+        "hull": "#344258",
+        "glass": "#F8FFE5",
+        "paint": "#DF5339"
+      },
+      "bones": [
+        {
+          "name": "body",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [-19, -13],
+                [-5, -8],
+                [20, -5],
+                [6, 0],
+                [-13, -1]
+              ],
+              "colorSlot": "hull"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 3,
+              "cy": -7,
+              "rx": 7,
+              "ry": 5,
+              "colorSlot": "glass"
+            },
+            {
+              "shape": "polygon",
+              "pts": [
+                [-18, -9],
+                [17, -5],
+                [-8, -2]
+              ],
+              "colorSlot": "paint"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arena.capsule",
+      "defaultPalette": {
+        "hull": "#344258",
+        "glass": "#F8FFE5",
+        "paint": "#DF5339"
+      },
+      "bones": [
+        {
+          "name": "body",
+          "shapes": [
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -12,
+              "rx": 9,
+              "ry": 5,
+              "colorSlot": "paint"
+            },
+            {
+              "shape": "polygon",
+              "pts": [
+                [-9, -12],
+                [0, -3],
+                [9, -12]
+              ],
+              "colorSlot": "glass"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -4,
+              "rx": 5,
+              "ry": 4,
+              "colorSlot": "hull"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 1,
+              "cy": -5,
+              "rx": 2,
+              "ry": 2,
+              "colorSlot": "paint"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arena.flare",
+      "defaultPalette": {
+        "hull": "#344258",
+        "glass": "#F8FFE5",
+        "paint": "#DF5339"
+      },
+      "bones": [
+        {
+          "name": "body",
+          "shapes": [
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": 0,
+              "rx": 4,
+              "ry": 3,
+              "colorSlot": "paint"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 1,
+              "cy": 0,
+              "rx": 2,
+              "ry": 1,
+              "colorSlot": "glass"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "arena.red-glider",
+      "category": "vehicle",
+      "names": {
+        "en": "Ember wing",
+        "ru": "Планер «Уголь»"
+      },
+      "tags": [
+        "glider",
+        "team:red"
+      ],
+      "sizeDip": [40, 13],
+      "spawn": {
+        "count": 3,
+        "surfaces": {
+          "air": 1
+        },
+        "enter": { "kind": "offscreenEdge" },
+        "exit": { "kind": "offscreenEdge" },
+        "respawnDelaySec": 1
+      },
+      "locomotion": {
+        "kind": "freeFlyer",
+        "maxSpeedDipS": 280,
+        "cruiseSpeedDipS": 180,
+        "turnRateDegS": 240,
+        "altitudeFrom": "screenBottom",
+        "altitudeBandDip": [20, 140],
+        "wander": 0.4
+      },
+      "sockets": [
+        {
+          "id": "gun",
+          "kind": "muzzle",
+          "offsetDip": [14, -5]
+        },
+        {
+          "id": "hook",
+          "kind": "carry",
+          "offsetDip": [0, 16],
+          "acceptsTags": [
+            "mechanoid"
+          ]
+        }
+      ],
+      "health": {
+        "max": 1,
+        "onDeath": [
+          {
+            "kind": "emitParticles",
+            "particle": "arena.explosion",
+            "count": 15,
+            "speedDipS": 95
+          },
+          {
+            "kind": "spawnChild",
+            "entity": "arena.red-mechanoid",
+            "velocityDipS": [0, -120]
+          }
+        ]
+      },
+      "behaviors": [
+        {
+          "id": "extract",
+          "priority": 180,
+          "when": {
+            "kind": "carrying",
+            "tag": "mechanoid"
+          },
+          "action": {
+            "kind": "patrol",
+            "waypoints": "surface"
+          },
+          "maxDurationSec": 30,
+          "cooldownSec": 0.1
+        },
+        {
+          "id": "rescue",
+          "priority": 150,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "mechanoid",
+            "radiusDip": 920
+          },
+          "action": {
+            "kind": "carry",
+            "targetTags": [
+              "mechanoid",
+              "team:red"
+            ],
+            "stopDistDip": 24
+          },
+          "cooldownSec": 0.5,
+          "maxDurationSec": 12
+        },
+        {
+          "id": "duel",
+          "priority": 70,
+          "initialDelaySec": 3,
+          "cooldownSec": 6,
+          "when": { "kind": "always" },
+          "action": {
+            "kind": "fireProjectile",
+            "muzzleSocket": "gun",
+            "projectile": "arena.red-pulse",
+            "targetTags": [
+              "glider",
+              "team:blue"
+            ],
+            "rangeDip": 1000
+          }
+        }
+      ],
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "arena.wing",
+        "palette": {
+          "paint": "#E84735"
+        }
+      }
+    },
+    {
+      "id": "arena.red-mechanoid",
+      "category": "prop",
+      "names": {
+        "en": "Ember pilot",
+        "ru": "Механоид «Уголь»"
+      },
+      "tags": [
+        "mechanoid",
+        "team:red"
+      ],
+      "sizeDip": [18, 17],
+      "spawn": {
+        "explicitOnly": true,
+        "enter": { "kind": "fromParent" }
+      },
+      "locomotion": {
+        "kind": "ballistic",
+        "gravityDipS2": 90,
+        "drag": 0.8
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "arena.capsule",
+        "palette": {
+          "paint": "#E84735"
+        }
+      }
+    },
+    {
+      "id": "arena.red-pulse",
+      "category": "projectile",
+      "names": {
+        "en": "Ember pulse",
+        "ru": "Импульс «Уголь»"
+      },
+      "sizeDip": [8, 6],
+      "spawn": {
+        "explicitOnly": true,
+        "enter": { "kind": "fromParent" }
+      },
+      "flags": {
+        "evictable": true
+      },
+      "locomotion": {
+        "kind": "projectile",
+        "speedDipS": 950,
+        "homing": 1,
+        "maxRangeDip": 1100,
+        "maxLifetimeSec": 1.5,
+        "onContact": {
+          "targetTags": [
+            "glider",
+            "team:blue"
+          ],
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 1
+            },
+            {
+              "kind": "emitParticles",
+              "particle": "arena.spark",
+              "count": 6,
+              "speedDipS": 54
+            }
+          ]
+        }
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "arena.flare",
+        "palette": {
+          "paint": "#E84735"
+        }
+      }
+    },
+    {
+      "id": "arena.blue-glider",
+      "category": "vehicle",
+      "names": {
+        "en": "Rain wing",
+        "ru": "Планер «Дождь»"
+      },
+      "tags": [
+        "glider",
+        "team:blue"
+      ],
+      "sizeDip": [40, 13],
+      "spawn": {
+        "count": 3,
+        "surfaces": {
+          "air": 1
+        },
+        "enter": { "kind": "offscreenEdge" },
+        "exit": { "kind": "offscreenEdge" },
+        "respawnDelaySec": 1
+      },
+      "locomotion": {
+        "kind": "freeFlyer",
+        "maxSpeedDipS": 280,
+        "cruiseSpeedDipS": 180,
+        "turnRateDegS": 240,
+        "altitudeFrom": "screenBottom",
+        "altitudeBandDip": [20, 140],
+        "wander": 0.4
+      },
+      "sockets": [
+        {
+          "id": "gun",
+          "kind": "muzzle",
+          "offsetDip": [14, -5]
+        },
+        {
+          "id": "hook",
+          "kind": "carry",
+          "offsetDip": [0, 16],
+          "acceptsTags": [
+            "mechanoid"
+          ]
+        }
+      ],
+      "health": {
+        "max": 1,
+        "onDeath": [
+          {
+            "kind": "emitParticles",
+            "particle": "arena.explosion",
+            "count": 15,
+            "speedDipS": 95
+          },
+          {
+            "kind": "spawnChild",
+            "entity": "arena.blue-mechanoid",
+            "velocityDipS": [0, -120]
+          }
+        ]
+      },
+      "behaviors": [
+        {
+          "id": "extract",
+          "priority": 180,
+          "when": {
+            "kind": "carrying",
+            "tag": "mechanoid"
+          },
+          "action": {
+            "kind": "patrol",
+            "waypoints": "surface"
+          },
+          "maxDurationSec": 30,
+          "cooldownSec": 0.1
+        },
+        {
+          "id": "rescue",
+          "priority": 150,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "mechanoid",
+            "radiusDip": 920
+          },
+          "action": {
+            "kind": "carry",
+            "targetTags": [
+              "mechanoid",
+              "team:blue"
+            ],
+            "stopDistDip": 24
+          },
+          "cooldownSec": 0.5,
+          "maxDurationSec": 12
+        },
+        {
+          "id": "duel",
+          "priority": 70,
+          "initialDelaySec": 3,
+          "cooldownSec": 6,
+          "when": { "kind": "always" },
+          "action": {
+            "kind": "fireProjectile",
+            "muzzleSocket": "gun",
+            "projectile": "arena.blue-pulse",
+            "targetTags": [
+              "glider",
+              "team:red"
+            ],
+            "rangeDip": 1000
+          }
+        }
+      ],
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "arena.wing",
+        "palette": {
+          "paint": "#328FE8"
+        }
+      }
+    },
+    {
+      "id": "arena.blue-mechanoid",
+      "category": "prop",
+      "names": {
+        "en": "Rain pilot",
+        "ru": "Механоид «Дождь»"
+      },
+      "tags": [
+        "mechanoid",
+        "team:blue"
+      ],
+      "sizeDip": [18, 17],
+      "spawn": {
+        "explicitOnly": true,
+        "enter": { "kind": "fromParent" }
+      },
+      "locomotion": {
+        "kind": "ballistic",
+        "gravityDipS2": 90,
+        "drag": 0.8
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "arena.capsule",
+        "palette": {
+          "paint": "#328FE8"
+        }
+      }
+    },
+    {
+      "id": "arena.blue-pulse",
+      "category": "projectile",
+      "names": {
+        "en": "Rain pulse",
+        "ru": "Импульс «Дождь»"
+      },
+      "sizeDip": [8, 6],
+      "spawn": {
+        "explicitOnly": true,
+        "enter": { "kind": "fromParent" }
+      },
+      "flags": {
+        "evictable": true
+      },
+      "locomotion": {
+        "kind": "projectile",
+        "speedDipS": 950,
+        "homing": 1,
+        "maxRangeDip": 1100,
+        "maxLifetimeSec": 1.5,
+        "onContact": {
+          "targetTags": [
+            "glider",
+            "team:red"
+          ],
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 1
+            },
+            {
+              "kind": "emitParticles",
+              "particle": "arena.spark",
+              "count": 6,
+              "speedDipS": 54
+            }
+          ]
+        }
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "arena.flare",
+        "palette": {
+          "paint": "#328FE8"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "speciesId": "critter.meadow-frog",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [66.0, 84.0],
+  "scale": 2.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "sitting-alert", "crouch": 0.0, "airborne": false },
+    { "phase": 1, "label": "half-crouch", "crouch": 0.5, "airborne": false },
+    { "phase": 2, "label": "deep-crouch", "crouch": 1.0, "airborne": false },
+    { "phase": 3, "label": "midair-leap", "crouch": 0.0, "airborne": true }
+  ]
+}

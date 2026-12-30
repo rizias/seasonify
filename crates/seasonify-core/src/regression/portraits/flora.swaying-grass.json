@@ -1,0 +1,14 @@
+{
+  "speciesId": "flora.swaying-grass",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [18.0, 96.0],
+  "scale": 1.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "calm-breeze", "windPhase": 0.0, "swayAmp": 2.0 },
+    { "phase": 1, "label": "sway-right", "windPhase": 1.2, "swayAmp": 4.0 },
+    { "phase": 2, "label": "gust-peak", "windPhase": 2.5, "swayAmp": 5.5 },
+    { "phase": 3, "label": "sway-left", "windPhase": 3.9, "swayAmp": 3.0 }
+  ]
+}

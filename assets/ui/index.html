@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seasonify | Controls</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310161f'/%3E%3Cg transform='translate(4,4)' fill='none' stroke='%2393dbfa' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='rotate(0 12 12)'%3E%3Cline x1='12' y1='12' x2='12' y2='2.6'/%3E%3Cpolyline points='9.6,5.8 12,8.1 14.4,5.8'/%3E%3C/g%3E%3Cg transform='rotate(60 12 12)'%3E%3Cline x1='12' y1='12' x2='12' y2='2.6'/%3E%3Cpolyline points='9.6,5.8 12,8.1 14.4,5.8'/%3E%3C/g%3E%3Cg transform='rotate(120 12 12)'%3E%3Cline x1='12' y1='12' x2='12' y2='2.6'/%3E%3Cpolyline points='9.6,5.8 12,8.1 14.4,5.8'/%3E%3C/g%3E%3Cg transform='rotate(180 12 12)'%3E%3Cline x1='12' y1='12' x2='12' y2='2.6'/%3E%3Cpolyline points='9.6,5.8 12,8.1 14.4,5.8'/%3E%3C/g%3E%3Cg transform='rotate(240 12 12)'%3E%3Cline x1='12' y1='12' x2='12' y2='2.6'/%3E%3Cpolyline points='9.6,5.8 12,8.1 14.4,5.8'/%3E%3C/g%3E%3Cg transform='rotate(300 12 12)'%3E%3Cline x1='12' y1='12' x2='12' y2='2.6'/%3E%3Cpolyline points='9.6,5.8 12,8.1 14.4,5.8'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2.2'/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/views.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header></header>
+      <aside></aside>
+      <main></main>
+      <footer aria-live="polite"></footer>
+    </div>
+    <dialog>
+      <form class="stack" id="form">
+        <h2></h2>
+        <p></p>
+        <input required maxlength="32" aria-label="Preset name" />
+        <span class="bad"></span>
+        <div class="row">
+          <button type="button" class="push" data-do="cancel">Cancel</button>
+          <button class="primary" type="submit"></button>
+        </div>
+      </form>
+    </dialog>
+    <div role="status" id="toast"></div>
+    <div class="menu" role="listbox" hidden></div>
+    <script src="/state.js"></script>
+    <script src="/views.js"></script>
+    <script src="/focus_canvas.js"></script>
+    <script src="/weather_canvas.js"></script>
+    <script src="/events.js"></script>
+    <script src="/bridge.js"></script>
+  </body>
+</html>

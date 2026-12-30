@@ -1,0 +1,1216 @@
+{
+  "schemaVersion": 3,
+  "packId": "builtin-japan-winter",
+  "names": {
+    "en": "Japan & Hokkaido · Winter",
+    "ru": "Япония и Хоккайдо · Зима"
+  },
+  "version": "1.0.0",
+  "regions": [
+    "JP",
+    "KR",
+    "CN",
+    "TW"
+  ],
+  "seasons": [
+    "winter"
+  ],
+  "kind": "addon",
+  "rigs": [
+    {
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            -2.473666
+          ]
+        },
+        {
+          "name": "head-motion",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "tip",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "bill-tip",
+          "parent": "head-motion",
+          "shapes": []
+        },
+        {
+          "name": "far-foot",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "near-foot",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "far-ankle",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "near-ankle",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "rear-tip",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "front-tip",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "bar-tip",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "tail-mark-0",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "tail-mark-1",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "tail-mark-2",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "tail-mark-3",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "name": "legs",
+          "parent": "body",
+          "shapes": []
+        },
+        {
+          "hiddenIn": "pixel-art",
+          "name": "tarsi",
+          "parent": "legs",
+          "shapes": [
+            {
+              "alpha": 0.827451,
+              "colorSlot": "farLeg",
+              "pointBones": [
+                null,
+                "far-ankle",
+                "far-foot"
+              ],
+              "pts": [
+                [
+                  0.6,
+                  3.844
+                ],
+                [
+                  -0.3,
+                  6.28624
+                ],
+                [
+                  0.9,
+                  8.931999
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.74
+            },
+            {
+              "alpha": 0.960784,
+              "colorSlot": "legs",
+              "pointBones": [
+                null,
+                "near-ankle",
+                "near-foot"
+              ],
+              "pts": [
+                [
+                  -1.2,
+                  3.844
+                ],
+                [
+                  -2.1,
+                  6.388
+                ],
+                [
+                  -0.7,
+                  8.931999
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.74
+            }
+          ]
+        },
+        {
+          "name": "pixel-tarsi",
+          "parent": "legs",
+          "shapes": [
+            {
+              "alpha": 0.827451,
+              "colorSlot": "farLeg",
+              "pointBones": [
+                null,
+                "far-ankle",
+                "far-foot"
+              ],
+              "pts": [
+                [
+                  0.6,
+                  3.844
+                ],
+                [
+                  -0.3,
+                  6.28624
+                ],
+                [
+                  0.9,
+                  8.931999
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.95
+            },
+            {
+              "alpha": 0.960784,
+              "colorSlot": "legs",
+              "pointBones": [
+                null,
+                "near-ankle",
+                "near-foot"
+              ],
+              "pts": [
+                [
+                  -1.2,
+                  3.844
+                ],
+                [
+                  -2.1,
+                  6.388
+                ],
+                [
+                  -0.7,
+                  8.931999
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.95
+            }
+          ],
+          "visibleIn": "pixel-art"
+        },
+        {
+          "hiddenIn": "pixel-art",
+          "name": "toes",
+          "parent": "legs",
+          "shapes": [
+            {
+              "alpha": 0.827451,
+              "colorSlot": "farLeg",
+              "pointBones": [
+                "far-foot",
+                "far-foot",
+                "far-foot"
+              ],
+              "pts": [
+                [
+                  -0.1,
+                  8.931999
+                ],
+                [
+                  0.9,
+                  8.931999
+                ],
+                [
+                  2.4,
+                  8.931999
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.62
+            },
+            {
+              "alpha": 0.960784,
+              "colorSlot": "legs",
+              "pointBones": [
+                "near-foot",
+                "near-foot",
+                "near-foot"
+              ],
+              "pts": [
+                [
+                  -1.7,
+                  8.931999
+                ],
+                [
+                  -0.7,
+                  8.931999
+                ],
+                [
+                  0.8,
+                  8.931999
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.62
+            }
+          ]
+        },
+        {
+          "name": "rear-wing",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.901961,
+              "colorSlot": "wing",
+              "pointBones": [
+                null,
+                "rear-tip",
+                "rear-tip",
+                null
+              ],
+              "pts": [
+                [
+                  2,
+                  -2.3
+                ],
+                [
+                  -5.2,
+                  -3.6
+                ],
+                [
+                  -9.2,
+                  -0.6
+                ],
+                [
+                  -2.4,
+                  0.5
+                ]
+              ],
+              "shape": "polygon"
+            }
+          ]
+        },
+        {
+          "hiddenIn": "pixel-art",
+          "name": "tail",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.992157,
+              "colorSlot": "tail",
+              "pointBones": [
+                null,
+                "tip",
+                "tip",
+                "tip",
+                "tip",
+                null
+              ],
+              "pts": [
+                [
+                  -4.416,
+                  -0.582
+                ],
+                [
+                  -25.407047,
+                  -5.354285
+                ],
+                [
+                  -26.207047,
+                  -4.434285
+                ],
+                [
+                  -25.107048,
+                  -4.089285
+                ],
+                [
+                  -24.607048,
+                  -3.203785
+                ],
+                [
+                  -3.616,
+                  1.097
+                ]
+              ],
+              "shape": "polygon"
+            },
+            {
+              "alpha": 0.988235,
+              "colorSlot": "tailTip",
+              "pointBones": [
+                null,
+                "tip"
+              ],
+              "pts": [
+                [
+                  -4.416,
+                  1.097
+                ],
+                [
+                  -24.807047,
+                  -3.284285
+                ]
+              ],
+              "shape": "polyline",
+              "width": 0.85
+            }
+          ]
+        },
+        {
+          "name": "pixel-tail",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.992157,
+              "colorSlot": "tail",
+              "pointBones": [
+                null,
+                "tip",
+                "tip",
+                "tip",
+                "tip",
+                null
+              ],
+              "pts": [
+                [
+                  -4.416,
+                  -0.854
+                ],
+                [
+                  -25.407047,
+                  -5.734285
+                ],
+                [
+                  -26.207047,
+                  -4.494285
+                ],
+                [
+                  -25.107048,
+                  -4.029285
+                ],
+                [
+                  -24.607048,
+                  -2.835785
+                ],
+                [
+                  -3.616,
+                  1.409
+                ]
+              ],
+              "shape": "polygon"
+            }
+          ],
+          "visibleIn": "pixel-art"
+        },
+        {
+          "name": "rump",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.72549,
+              "colorSlot": "outlineTint",
+              "cx": 0.3,
+              "cy": 0.3,
+              "rx": 7.55,
+              "ry": 6.85,
+              "shape": "ellipse"
+            }
+          ]
+        },
+        {
+          "name": "outline",
+          "parent": "head-motion",
+          "shapes": [
+            {
+              "alpha": 0.72549,
+              "colorSlot": "outlineTint",
+              "cx": 3.1,
+              "cy": -4.2,
+              "rx": 5.6,
+              "ry": 5.6,
+              "shape": "ellipse"
+            }
+          ]
+        },
+        {
+          "name": "breast",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.996078,
+              "colorSlot": "breast",
+              "pointBones": [
+                null,
+                null,
+                null,
+                "head-motion",
+                "head-motion",
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "pts": [
+                [
+                  -6.348,
+                  0.1
+                ],
+                [
+                  -4.278,
+                  -4.464
+                ],
+                [
+                  -0.828,
+                  -5.828
+                ],
+                [
+                  0.3775,
+                  -5.9325
+                ],
+                [
+                  6.466,
+                  -2.121
+                ],
+                [
+                  6.624,
+                  -1.116
+                ],
+                [
+                  6.072,
+                  3.224
+                ],
+                [
+                  2.484,
+                  5.828
+                ],
+                [
+                  -1.932,
+                  5.704
+                ],
+                [
+                  -5.244,
+                  3.472
+                ]
+              ],
+              "shape": "polygon"
+            },
+            {
+              "alpha": 0.996078,
+              "colorSlot": "breast",
+              "cx": 0.3,
+              "cy": 0.25,
+              "rx": 6.348,
+              "ry": 5.704,
+              "shape": "ellipse"
+            },
+            {
+              "alpha": 0.843137,
+              "colorSlot": "breastHighlight",
+              "cx": 2.07,
+              "cy": 1.364,
+              "rx": 3.45,
+              "ry": 3.224,
+              "shape": "ellipse"
+            },
+            {
+              "alpha": 0.992157,
+              "colorSlot": "back",
+              "pointBones": [
+                "head-motion",
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "pts": [
+                [
+                  0.526,
+                  -5.4375
+                ],
+                [
+                  -0.552,
+                  -5.952
+                ],
+                [
+                  -4.416,
+                  -4.464
+                ],
+                [
+                  -6.348,
+                  0.05
+                ],
+                [
+                  -2.76,
+                  0.35
+                ],
+                [
+                  1.104,
+                  -1.364
+                ]
+              ],
+              "shape": "polygon"
+            }
+          ]
+        },
+        {
+          "name": "wing",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.996078,
+              "colorSlot": "wing",
+              "pts": [
+                [
+                  1.7,
+                  -2.8
+                ],
+                [
+                  2.7,
+                  -0.3
+                ],
+                [
+                  0.1,
+                  1.8
+                ],
+                [
+                  -5.1,
+                  1.4
+                ],
+                [
+                  -8.3,
+                  -0.2
+                ],
+                [
+                  -3.9,
+                  -3.1
+                ]
+              ],
+              "shape": "polygon"
+            },
+            {
+              "alpha": 0.980392,
+              "colorSlot": "wingBar",
+              "pts": [
+                [
+                  0.9,
+                  -1.1
+                ],
+                [
+                  -4.5,
+                  -0.2
+                ]
+              ],
+              "shape": "polyline",
+              "width": 1.35
+            }
+          ]
+        },
+        {
+          "name": "front-wing",
+          "parent": "body",
+          "shapes": [
+            {
+              "alpha": 0.996078,
+              "colorSlot": "wing",
+              "pointBones": [
+                null,
+                "front-tip",
+                "front-tip",
+                null
+              ],
+              "pts": [
+                [
+                  1.8,
+                  -1.2
+                ],
+                [
+                  -11.2,
+                  -1.4
+                ],
+                [
+                  -14.2,
+                  2
+                ],
+                [
+                  -3.4,
+                  1.8
+                ]
+              ],
+              "shape": "polygon"
+            },
+            {
+              "alpha": 0.980392,
+              "colorSlot": "wingBar",
+              "pointBones": [
+                null,
+                "bar-tip"
+              ],
+              "pts": [
+                [
+                  -0.8,
+                  -0.6
+                ],
+                [
+                  -9.2,
+                  -0.7
+                ]
+              ],
+              "shape": "polyline",
+              "width": 1.55
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "head-motion",
+          "shapes": [
+            {
+              "alpha": 1,
+              "colorSlot": "head",
+              "cx": 3.1,
+              "cy": -4.2,
+              "rx": 4.95,
+              "ry": 4.95,
+              "shape": "ellipse"
+            },
+            {
+              "alpha": 1,
+              "colorSlot": "#0E1016",
+              "cx": 5.1,
+              "cy": -4.75,
+              "rx": 0.98,
+              "ry": 0.98,
+              "shape": "ellipse"
+            }
+          ]
+        },
+        {
+          "hiddenIn": "pixel-art",
+          "name": "glint",
+          "parent": "head-motion",
+          "shapes": [
+            {
+              "alpha": 0.921569,
+              "colorSlot": "#FFFFFF",
+              "cx": 5.35,
+              "cy": -5.01,
+              "rx": 0.3,
+              "ry": 0.3,
+              "shape": "ellipse"
+            }
+          ]
+        },
+        {
+          "name": "bill",
+          "parent": "head-motion",
+          "shapes": [
+            {
+              "alpha": 1,
+              "colorSlot": "lowerBeak",
+              "pointBones": [
+                null,
+                "bill-tip",
+                null
+              ],
+              "pts": [
+                [
+                  6.711999,
+                  -4.08
+                ],
+                [
+                  9.967999,
+                  -3.8
+                ],
+                [
+                  6.612,
+                  -3.1
+                ]
+              ],
+              "shape": "polygon"
+            },
+            {
+              "alpha": 1,
+              "colorSlot": "beak",
+              "pointBones": [
+                null,
+                "bill-tip",
+                null
+              ],
+              "pts": [
+                [
+                  6.862,
+                  -5.1
+                ],
+                [
+                  10.318,
+                  -3.92
+                ],
+                [
+                  6.711999,
+                  -4.02
+                ]
+              ],
+              "shape": "polygon"
+            }
+          ]
+        },
+        {
+          "attachment": "branch",
+          "name": "branch",
+          "parent": "bill-tip",
+          "shapes": [
+            {
+              "alpha": 1,
+              "colorSlot": "#744A2A",
+              "pts": [
+                [
+                  8.318,
+                  -2.42
+                ],
+                [
+                  19.818001,
+                  -6.42
+                ]
+              ],
+              "shape": "polyline",
+              "width": 1.6
+            },
+            {
+              "alpha": 1,
+              "colorSlot": "#744A2A",
+              "pts": [
+                [
+                  15.318,
+                  -4.72
+                ],
+                [
+                  18.318001,
+                  -1.52
+                ]
+              ],
+              "shape": "polyline",
+              "width": 1.2
+            }
+          ]
+        },
+        {
+          "attachment": "carrot",
+          "name": "carrot",
+          "parent": "bill-tip",
+          "shapes": [
+            {
+              "alpha": 1,
+              "colorSlot": "#F68020",
+              "pts": [
+                [
+                  10.518,
+                  -5.52
+                ],
+                [
+                  20.118,
+                  -3.32
+                ],
+                [
+                  10.518,
+                  -1.52
+                ]
+              ],
+              "shape": "polygon"
+            },
+            {
+              "alpha": 1,
+              "colorSlot": "#369844",
+              "pts": [
+                [
+                  10.418,
+                  -3.72
+                ],
+                [
+                  8.118,
+                  -5.52
+                ]
+              ],
+              "shape": "polyline",
+              "width": 1.3
+            }
+          ]
+        }
+      ],
+      "defaultPalette": {
+        "back": "#E6EEF6",
+        "beak": "#262832",
+        "breast": "#FAFCFF",
+        "breastHighlight": "#FFFFFF",
+        "farLeg": "#424045",
+        "head": "#FCFEFF",
+        "legs": "#545258",
+        "lowerBeak": "#1E2028",
+        "outlineTint": "#A8BAD0",
+        "tail": "#282B34",
+        "tailTip": "#F6FAFF",
+        "wing": "#3A3A46",
+        "wingBar": "#E6B6C0"
+      },
+      "id": "jp.shima-enaga",
+      "unitScale": 0.96
+    }
+  ],
+  "entities": [
+    {
+      "id": "jp.shima-enaga",
+      "names": {
+        "en": "Shima-enaga (Snow Fairy)",
+        "ru": "Сима-энага (Снежная фея)"
+      },
+      "regionLabels": {
+        "en": "Japan / Hokkaido",
+        "ru": "Япония / Хоккайдо"
+      },
+      "regions": [
+        "JP",
+        "KR",
+        "CN",
+        "TW"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "category": "bird",
+      "gate": "builtin.titmouse-at-cursor",
+      "aliases": [
+        "shima-enaga",
+        "shima_enaga",
+        "shimaenaga"
+      ],
+      "tags": [
+        "bird",
+        "songbird",
+        "flocking",
+        "deliver_parts"
+      ],
+      "sizeDip": [
+        28,
+        22
+      ],
+      "scaleRange": [
+        0.29,
+        0.32
+      ],
+      "zLayer": 10,
+      "spawn": {
+        "count": 1,
+        "seasons": [
+          "winter"
+        ]
+      },
+      "locomotion": {
+        "kind": "percher",
+        "hopSpeedDipS": 110,
+        "flightSpeedDipS": 245,
+        "canClingVertical": false,
+        "affectedByWind": 0.75
+      },
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "sprites/bird_shima_enaga.png",
+        "frameWPx": 128,
+        "frameHPx": 128,
+        "pixelArt": false,
+        "attachmentRigId": "core.carried-parts",
+        "attachmentOffsetDip": [
+          15.0,
+          -19.0
+        ],
+        "headAnchors": {
+          "default": {
+            "u": 0.641,
+            "v": 0.406,
+            "scale": 0.88,
+            "rotDeg": 0.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.641,
+              "v": 0.406,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "1": {
+              "u": 0.734,
+              "v": 0.352,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "2": {
+              "u": 0.641,
+              "v": 0.539,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.641,
+              "v": 0.406,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "0,1": {
+              "u": 0.633,
+              "v": 0.406,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "0,2": {
+              "u": 0.664,
+              "v": 0.383,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "0,3": {
+              "u": 0.68,
+              "v": 0.555,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "1,0": {
+              "u": 0.734,
+              "v": 0.352,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "1,1": {
+              "u": 0.734,
+              "v": 0.352,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "1,2": {
+              "u": 0.734,
+              "v": 0.352,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "1,3": {
+              "u": 0.734,
+              "v": 0.352,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "2,0": {
+              "u": 0.641,
+              "v": 0.539,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            },
+            "2,1": {
+              "u": 0.531,
+              "v": 0.562,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            },
+            "2,2": {
+              "u": 0.664,
+              "v": 0.43,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            },
+            "2,3": {
+              "u": 0.625,
+              "v": 0.383,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "core.sprite-bird.idle",
+        "move": "core.sprite-bird.hop",
+        "airborne": "core.sprite-bird.fly",
+        "interact": "core.sprite-bird.peck",
+        "burrow": "core.sprite-bird.dig",
+        "sleep": "core.sprite-bird.sleep",
+        "react": "core.sprite-bird.chirp"
+      },
+      "behaviors": [
+        {
+          "id": "deliver-part",
+          "priority": 105,
+          "cooldownSec": 0.1,
+          "maxDurationSec": 8,
+          "when": {
+            "kind": "assemblyMissing",
+            "blueprintTag": "assembly:window"
+          },
+          "action": {
+            "kind": "deliverPart",
+            "partTags": [
+              "twig",
+              "carrot"
+            ],
+            "toBlueprintTag": "assembly:window",
+            "maxTravelSec": 8
+          }
+        },
+        {
+          "id": "evade-ground",
+          "priority": 150,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 6,
+          "interruptible": true,
+          "when": {
+            "kind": "entityWithTagApproaching",
+            "tag": "hazard:ground",
+            "radiusDip": 140
+          },
+          "action": {
+            "kind": "evadeTags",
+            "threatTags": [
+              "hazard:ground"
+            ],
+            "triggerRadiusDip": 140,
+            "exitRadiusDip": 210,
+            "fleeMode": "flyAway"
+          }
+        },
+        {
+          "id": "startle",
+          "gate": "builtin.micro-events",
+          "priority": 145,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 6,
+          "interruptible": true,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "prankster:honk",
+            "radiusDip": 165
+          },
+          "action": {
+            "kind": "evadeTags",
+            "threatTags": [
+              "prankster:honk"
+            ],
+            "triggerRadiusDip": 140,
+            "exitRadiusDip": 210,
+            "fleeMode": "flyAway"
+          }
+        },
+        {
+          "id": "avoid-predator",
+          "gate": "builtin.micro-events",
+          "priority": 144,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 6,
+          "interruptible": true,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "predator:playful",
+            "radiusDip": 150
+          },
+          "action": {
+            "kind": "evadeTags",
+            "threatTags": [
+              "predator:playful"
+            ],
+            "triggerRadiusDip": 140,
+            "exitRadiusDip": 210,
+            "fleeMode": "flyAway"
+          }
+        },
+        {
+          "id": "forage",
+          "initialDelaySec": 0.1,
+          "gate": "builtin.micro-events",
+          "priority": 80,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 6,
+          "interruptible": true,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "prey:worm",
+            "radiusDip": 260
+          },
+          "action": {
+            "kind": "approachAndInteract",
+            "targetTag": "prey:worm",
+            "stopDistDip": 22,
+            "clip": "core.sprite-bird.peck"
+          },
+          "onComplete": [
+            {
+              "kind": "impulseTarget",
+              "impulse": "despawnConsumed"
+            }
+          ]
+        },
+        {
+          "id": "pluck",
+          "initialDelaySec": 0.1,
+          "gate": "builtin.micro-events",
+          "priority": 79,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 6,
+          "interruptible": true,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "edible:berry",
+            "radiusDip": 260
+          },
+          "action": {
+            "kind": "approachAndInteract",
+            "targetTag": "edible:berry",
+            "stopDistDip": 26,
+            "clip": "core.sprite-bird.peck"
+          },
+          "onComplete": [
+            {
+              "kind": "impulseTarget",
+              "impulse": "despawnConsumed"
+            }
+          ]
+        },
+        {
+          "id": "perch",
+          "priority": 30,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 6,
+          "interruptible": true,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "tree",
+            "radiusDip": 380,
+            "requiresFreeSocket": "perch"
+          },
+          "action": {
+            "kind": "useSocket",
+            "targetTag": "tree",
+            "socketKind": "perch",
+            "maxTravelSec": 4,
+            "dwellSec": 2,
+            "performClip": "core.sprite-bird.idle"
+          }
+        }
+      ]
+    }
+  ]
+}

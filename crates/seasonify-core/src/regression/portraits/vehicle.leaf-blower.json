@@ -1,0 +1,14 @@
+{
+  "speciesId": "vehicle.leaf-blower",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [48.0, 92.0],
+  "scale": 1.35,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "blow-0", "wheelAngle": 0.0, "nozzlePhase": 0.0 },
+    { "phase": 1, "label": "blow-1", "wheelAngle": 0.8, "nozzlePhase": 0.02 },
+    { "phase": 2, "label": "blow-2", "wheelAngle": 1.6, "nozzlePhase": 0.04 },
+    { "phase": 3, "label": "blow-3", "wheelAngle": 2.4, "nozzlePhase": 0.06 }
+  ]
+}

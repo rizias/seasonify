@@ -1,0 +1,14 @@
+{
+  "speciesId": "forest.woodpecker",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [60.0, 64.0],
+  "scale": 2.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "clinging-upright", "drumPhase": 0.0 },
+    { "phase": 1, "label": "strike-approach", "drumPhase": 0.04 },
+    { "phase": 2, "label": "strike-impact", "drumPhase": 0.071 },
+    { "phase": 3, "label": "strike-recoil", "drumPhase": 0.11 }
+  ]
+}

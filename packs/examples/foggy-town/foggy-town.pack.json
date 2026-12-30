@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "packId": "foggy-town",
+  "kind": "world",
+  "version": "1.0.0",
+  "names": {"en": "Cinderwick", "ru": "Пепельный Бор"},
+  "regions": ["*"],
+  "seasons": ["winter", "spring", "summer", "autumn"],
+  "particles": [{
+    "id": "foggy.ash",
+    "shape": {"kind": "dot"},
+    "colors": ["#84858B", "#ABADB1", "#60616B"],
+    "sizeDip": [1.5, 3.0],
+    "velocityYDipS": [90, 130],
+    "gravityDipS2": 18,
+    "flutter": 0.4,
+    "lifetimeSec": [8, 12],
+    "onLand": {"depositMedium": "foggy.ash-layer", "depositDip": 0.6}
+  }],
+  "surfaceMedia": [{
+    "id": "foggy.ash-layer",
+    "seasons": ["winter", "spring", "summer", "autumn"],
+    "maxHeightDip": 5,
+    "growthMode": "fallingDeposit",
+    "decayRateDipS": 0,
+    "renderStyle": "smoothDrift",
+    "primaryColor": "#74757C",
+    "highlightColor": "#AFB2B7",
+    "shadowColor": "#444851"
+  }],
+  "weather": [{
+    "when": {},
+    "precipitation": [{"particle": "foggy.ash", "ratePerSecPerKpx": 9, "intensityFrom": "constant"}],
+    "atmosphere": ["foggy.mist"]
+  }],
+  "atmosphere": [{
+    "id": "foggy.mist",
+    "kind": "fogBank",
+    "density": 0.88,
+    "heightFraction": 0.32,
+    "driftDipS": 8,
+    "colors": ["#959CA1", "#C2C5C6"]
+  }],
+  "rigs": [
+    {
+      "id": "foggy.chair-rig",
+      "defaultPalette": {"tire": "#292C32", "frame": "#808894", "seat": "#603D40"},
+      "bones": [{"name": "root", "pivot": [0, 0], "shapes": [
+        {"shape": "roundedRect", "x": -12, "y": -36, "w": 4, "h": 24, "r": 1, "colorSlot": "seat"},
+        {"shape": "roundedRect", "x": -12, "y": -19, "w": 25, "h": 5, "r": 1, "colorSlot": "seat"},
+        {"shape": "roundedRect", "x": 10, "y": -15, "w": 3, "h": 12, "r": 1, "colorSlot": "frame"},
+        {"shape": "ellipse", "cx": -6, "cy": -11, "rx": 11, "ry": 11, "colorSlot": "tire"},
+        {"shape": "ellipse", "cx": -6, "cy": -11, "rx": 8, "ry": 8, "colorSlot": "frame"},
+        {"shape": "ellipse", "cx": 12, "cy": -4, "rx": 4, "ry": 4, "colorSlot": "tire"}
+      ]}]
+    },
+    {
+      "id": "foggy.nurse-rig",
+      "defaultPalette": {"uniform": "#D4C9B2", "skin": "#9B786C", "trim": "#853E43"},
+      "bones": [{"name": "root", "pivot": [0, 0], "shapes": [
+        {"shape": "roundedRect", "x": -5, "y": -14, "w": 3, "h": 14, "r": 1, "colorSlot": "skin"},
+        {"shape": "roundedRect", "x": 2, "y": -14, "w": 3, "h": 14, "r": 1, "colorSlot": "skin"},
+        {"shape": "roundedRect", "x": -7, "y": -31, "w": 14, "h": 21, "r": 3, "colorSlot": "uniform"},
+        {"shape": "ellipse", "cx": 2, "cy": -35, "rx": 6, "ry": 7, "colorSlot": "skin"},
+        {"shape": "roundedRect", "x": -6, "y": -44, "w": 15, "h": 6, "r": 2, "colorSlot": "uniform"},
+        {"shape": "roundedRect", "x": -6, "y": -40, "w": 15, "h": 2, "r": 1, "colorSlot": "trim"}
+      ]}]
+    },
+    {
+      "id": "foggy.giant-rig",
+      "defaultPalette": {"coat": "#35373D", "mask": "#757782", "boots": "#202226"},
+      "bones": [{"name": "root", "pivot": [0, 0], "shapes": [
+        {"shape": "roundedRect", "x": -22, "y": -58, "w": 15, "h": 58, "r": 5, "colorSlot": "boots"},
+        {"shape": "roundedRect", "x": 7, "y": -58, "w": 15, "h": 58, "r": 5, "colorSlot": "boots"},
+        {"shape": "roundedRect", "x": -29, "y": -134, "w": 58, "h": 100, "r": 12, "colorSlot": "coat"},
+        {"shape": "ellipse", "cx": 8, "cy": -137, "rx": 16, "ry": 22, "colorSlot": "mask"},
+        {"shape": "roundedRect", "x": 5, "y": -142, "w": 19, "h": 4, "r": 2, "colorSlot": "boots"}
+      ]}]
+    }
+  ],
+  "animations": [{
+    "id": "foggy.twitch",
+    "durationSec": 0.4,
+    "loopMode": "loop",
+    "boneTracks": [{"bone": "root", "keyframes": [
+      {"timeSec": 0, "offset": [0, 0]},
+      {"timeSec": 0.04, "offset": [-2, 0]},
+      {"timeSec": 0.1, "offset": [1, -1]},
+      {"timeSec": 0.16, "offset": [0, 0]},
+      {"timeSec": 0.4, "offset": [0, 0]}
+    ]}]
+  }],
+  "entities": [
+    {
+      "id": "foggy.wheelchair",
+      "names": {"en": "Empty wheelchair", "ru": "Пустая коляска"},
+      "category": "vehicle",
+      "sizeDip": [34, 36],
+      "spawn": {
+        "count": 1, "surfaces": {"taskbarTop": 1},
+        "enter": {"kind": "offscreenEdge"}, "exit": {"kind": "offscreenEdge"}
+      },
+      "locomotion": {"kind": "wheeled", "cruiseSpeedDipS": 42, "accelDipS2": 30, "wheelRadiusDip": 11},
+      "visual": {"kind": "proceduralRig", "rigId": "foggy.chair-rig"}
+    },
+    {
+      "id": "foggy.nurse",
+      "names": {"en": "Ward nurse", "ru": "Дежурная медсестра"},
+      "category": "groundCritter",
+      "sizeDip": [16, 44],
+      "spawn": {"count": 1, "surfaces": {"taskbarTop": 1}},
+      "locomotion": {"kind": "walker", "walkSpeedDipS": 32, "runSpeedDipS": 63},
+      "behaviors": [{
+        "id": "shudder", "priority": 50, "cooldownSec": 4, "maxDurationSec": 2,
+        "when": {"kind": "always"},
+        "action": {"kind": "restInPlace", "clip": "foggy.twitch", "minSec": 1, "maxSec": 1.6}
+      }],
+      "visual": {"kind": "proceduralRig", "rigId": "foggy.nurse-rig"}
+    },
+    {
+      "id": "foggy.night-porter",
+      "names": {"en": "The night porter", "ru": "Ночной портье"},
+      "category": "groundCritter",
+      "sizeDip": [58, 160],
+      "spawn": {
+        "count": 1, "surfaces": {"taskbarTop": 1},
+        "enter": {"kind": "offscreenEdge"}, "exit": {"kind": "offscreenEdge"},
+        "rare": {"meanIntervalSec": 1200, "durationSec": 90}
+      },
+      "locomotion": {"kind": "walker", "walkSpeedDipS": 52, "runSpeedDipS": 70, "crossMonitors": true},
+      "visual": {"kind": "proceduralRig", "rigId": "foggy.giant-rig"}
+    }
+  ]
+}

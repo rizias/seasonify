@@ -1,0 +1,14 @@
+{
+  "speciesId": "insect.meadow-grasshopper",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [62.0, 76.0],
+  "scale": 2.4,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "resting-neutral", "legPhase": 0.0, "airborne": false },
+    { "phase": 1, "label": "coiled-legs", "legPhase": 1.57, "airborne": false },
+    { "phase": 2, "label": "leaping-up", "legPhase": 0.8, "airborne": true },
+    { "phase": 3, "label": "leaping-arc", "legPhase": 3.14, "airborne": true }
+  ]
+}

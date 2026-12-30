@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "packId": "dust.world",
+  "kind": "world",
+  "names": {"en": "Ash", "ru": "Пепел"},
+  "version": "1",
+  "toggles": [
+    {"id": "dust.weather", "names": {"en": "Weather", "ru": "Погода"}, "default": true}
+  ],
+  "rigs": [{
+    "id": "dust.point", "defaultPalette": {"body": "#847768"},
+    "bones": [{"name": "root", "shapes": [
+      {"shape": "ellipse", "cx": 0, "cy": -4, "rx": 4, "ry": 4, "colorSlot": "body"}
+    ]}]
+  }],
+  "entities": [{
+    "id": "dust.marker", "category": "bird", "names": {"en": "Marker", "ru": "Метка"},
+    "spawn": {"count": 1, "surfaces": {"taskbarTop": 1, "screenBottom": 1}},
+    "locomotion": {"kind": "staticAnchored"},
+    "visual": {"kind": "proceduralRig", "rigId": "dust.point"}
+  }],
+  "particles": [{
+    "id": "dust.ash", "shape": {"kind": "dot"}, "colors": ["#A89988"],
+    "velocityYDipS": [450, 450], "windFactor": 0, "lifetimeSec": [6, 6],
+    "onLand": {"depositMedium": "dust.ash-layer", "depositDip": 1}
+  }],
+  "weather": [{
+    "gate": "dust.weather",
+    "when": {"seasons": [], "styles": []},
+    "precipitation": [{"particle": "dust.ash", "ratePerSecPerKpx": 60,
+      "densityPerKpx": 120, "intensityFrom": "precipitation"}],
+    "atmosphere": ["dust.fog"]
+  }],
+  "surfaceMedia": [{
+    "id": "dust.ash-layer", "seasons": [], "maxHeightDip": 6,
+    "growthMode": "fallingDeposit", "renderStyle": "smoothDrift",
+    "primaryColor": "#847768", "highlightColor": "#A89988", "shadowColor": "#665544"
+  }],
+  "decor": [{
+    "id": "dust.strand", "kind": "strand", "attachTo": ["windowTop", "screenTop"],
+    "strand": {"segmentDip": 16, "sagFraction": 0.06, "stiffness": 0.4,
+      "rope": {"widthDip": 3, "colors": ["#847768", "#665544"]}}
+  }],
+  "atmosphere": [
+    {"id": "dust.fog", "kind": "fogBank", "density": 0.9, "heightFraction": 0.4,
+      "colors": ["#847768", "#A89988"], "driftDipS": 20, "noiseScale": 0.02},
+    {"id": "dust.tint", "kind": "tint", "colorHex": "#AA7766", "alpha": 0.2}
+  ]
+}

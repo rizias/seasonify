@@ -1,0 +1,14 @@
+{
+  "speciesId": "vehicle.retro-tram",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [50.0, 92.0],
+  "scale": 1.1,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "cruise-0", "wheelAngle": 0.0, "glowPhase": 0.0 },
+    { "phase": 1, "label": "cruise-1", "wheelAngle": 0.8, "glowPhase": 0.7 },
+    { "phase": 2, "label": "cruise-2", "wheelAngle": 1.6, "glowPhase": 1.4 },
+    { "phase": 3, "label": "cruise-3", "wheelAngle": 2.4, "glowPhase": 2.1 }
+  ]
+}

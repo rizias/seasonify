@@ -1,0 +1,14 @@
+{
+  "speciesId": "europe.robin",
+  "canvasSizePx": [128, 128],
+  "dpi": 144,
+  "anchorPx": [70.0, 72.0],
+  "scale": 1.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "perched", "pose": "perched", "animPhase": 0.3 },
+    { "phase": 1, "label": "walking-hop", "pose": "walking", "animPhase": 2.6 },
+    { "phase": 2, "label": "pecking", "pose": "pecking", "animPhase": 1.4 },
+    { "phase": 3, "label": "flying", "pose": "flying", "animPhase": 1.1 }
+  ]
+}

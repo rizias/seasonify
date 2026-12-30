@@ -1,0 +1,14 @@
+{
+  "speciesId": "holiday.cornice-lights",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [64.0, 48.0],
+  "scale": 1.9,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "steady-hang", "animPhase": 0.0, "swayXPx": 0.0 },
+    { "phase": 1, "label": "sway-right-twinkle", "animPhase": 0.9, "swayXPx": 6.0 },
+    { "phase": 2, "label": "sway-left-twinkle", "animPhase": 1.8, "swayXPx": -6.0 },
+    { "phase": 3, "label": "settling-glow", "animPhase": 2.7, "swayXPx": 2.0 }
+  ]
+}

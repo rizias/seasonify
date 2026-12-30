@@ -1,0 +1,14 @@
+{
+  "speciesId": "critter.mischief-goose",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [52.0, 90.0],
+  "scale": 1.7,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "idle-upright", "walkPhase": 0.0, "charging": false, "neckLow": 0.0, "tailWaggle": 0.0, "honkPhase": 0.0 },
+    { "phase": 1, "label": "waddling-stride", "walkPhase": 1.57, "charging": false, "neckLow": 0.15, "tailWaggle": 0.2, "honkPhase": 0.0 },
+    { "phase": 2, "label": "charging-low-neck", "walkPhase": 2.4, "charging": true, "neckLow": 0.85, "tailWaggle": 0.5, "honkPhase": 0.0 },
+    { "phase": 3, "label": "honking-loud", "walkPhase": 0.8, "charging": true, "neckLow": 0.65, "tailWaggle": 0.3, "honkPhase": 0.5 }
+  ]
+}

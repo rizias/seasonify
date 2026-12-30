@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3, "packId": "test.duel", "version": "1", "names": {"en": "Duel", "ru": "Дуэль"},
+  "rigs": [{
+    "id": "duel.dot", "defaultPalette": {"body": "#ffcc88"},
+    "bones": [{"name": "root", "shapes": [
+      {"shape": "ellipse", "cx": 0, "cy": 0, "rx": 3, "ry": 2, "colorSlot": "body"}
+    ]}]
+  }],
+  "particles": [
+    {"id": "duel.spark", "shape": {"kind": "dot"}, "lifetimeSec": [0.2, 0.2]},
+    {"id": "duel.explosion", "shape": {"kind": "dot"}, "lifetimeSec": [0.3, 0.3]}
+  ],
+  "entities": [
+    {
+      "id": "duel.left", "category": "vehicle", "names": {"en": "Left", "ru": "Левый"},
+      "tags": ["duel:flight", "team:alpha"],
+      "genomeRanges": {"sizeJitter": [1, 1], "tempoRange": [1, 1]},
+      "spawn": {"surfaces": {"air": 1}, "positions": [{"xFraction": 0.125, "facingRight": true}]},
+      "locomotion": {"kind": "freeFlyer", "maxSpeedDipS": 0, "altitudeFrom": "screenTop", "altitudeBandDip": [80, 80]},
+      "sockets": [{"id": "port", "kind": "muzzle", "offsetDip": [12, 0]}],
+      "health": {"max": 12},
+      "behaviors": [{
+        "id": "launch", "priority": 50, "cooldownSec": 1, "maxDurationSec": 1,
+        "when": {"kind": "nearEntityWithTag", "tag": "team:beta", "radiusDip": 500},
+        "action": {"kind": "fireProjectile", "projectile": "duel.bolt", "targetTags": ["team:beta"],
+          "rangeDip": 500, "muzzleSocket": "port"}
+      }],
+      "visual": {"kind": "proceduralRig", "rigId": "duel.dot"}
+    },
+    {
+      "id": "duel.right", "category": "vehicle", "names": {"en": "Right", "ru": "Правый"},
+      "tags": ["duel:flight", "team:beta"],
+      "genomeRanges": {"sizeJitter": [1, 1], "tempoRange": [1, 1]},
+      "spawn": {"surfaces": {"air": 1}, "positions": [{"xFraction": 0.875, "facingRight": false}]},
+      "locomotion": {"kind": "freeFlyer", "maxSpeedDipS": 0, "altitudeFrom": "screenTop", "altitudeBandDip": [80, 80]},
+      "sockets": [{"id": "grip", "kind": "carry"}],
+      "health": {"max": 8, "onDeath": [
+        {"kind": "emitParticles", "particle": "duel.explosion", "count": 7, "speedDipS": 20},
+        {"kind": "spawnChild", "entity": "duel.pilot", "velocityDipS": [0, -120]},
+        {"kind": "visualWaveArc", "colorHex": "#FF4400", "rings": 2}
+      ]},
+      "behaviors": [{
+        "id": "return", "priority": 50, "cooldownSec": 1, "maxDurationSec": 1,
+        "when": {"kind": "nearEntityWithTag", "tag": "team:alpha", "radiusDip": 500},
+        "action": {"kind": "fireProjectile", "projectile": "duel.bolt", "targetTag": "team:alpha",
+          "rangeDip": 500, "speedDipS": 480, "muzzleOffsetDip": [12, 0]}
+      }],
+      "visual": {"kind": "proceduralRig", "rigId": "duel.dot"}
+    },
+    {
+      "id": "duel.bolt", "category": "projectile", "names": {"en": "Bolt", "ru": "Искра"},
+      "spawn": {"count": 0, "enter": {"kind": "fromParent"}},
+      "sizeDip": [4, 4], "genomeRanges": {"sizeJitter": [1, 1], "tempoRange": [1, 1]},
+      "locomotion": {
+        "kind": "projectile", "speedDipS": 600, "maxRangeDip": 600, "maxLifetimeSec": 1,
+        "onContact": {"targetTags": ["duel:flight"], "effects": [
+          {"kind": "damage", "amount": 4},
+          {"kind": "emitParticles", "particle": "duel.spark", "count": 3, "speedDipS": 10}
+        ]}
+      },
+      "visual": {"kind": "proceduralRig", "rigId": "duel.dot"}
+    },
+    {
+      "id": "duel.pilot", "category": "prop", "names": {"en": "Pilot", "ru": "Пилот"},
+      "spawn": {"count": 0, "enter": {"kind": "fromParent"}},
+      "locomotion": {"kind": "ballistic", "gravityDipS2": 200, "drag": 0.1},
+      "lifecycle": {"stages": [
+        {"id": "ejected", "next": [{"to": "gone", "when": {"kind": "timer", "sec": 1}}]},
+        {"id": "gone", "despawn": true}
+      ]},
+      "visual": {"kind": "proceduralRig", "rigId": "duel.dot"}
+    }
+  ]
+}

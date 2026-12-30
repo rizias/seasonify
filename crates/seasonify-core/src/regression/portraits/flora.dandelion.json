@@ -1,0 +1,14 @@
+{
+  "speciesId": "flora.dandelion",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [64.0, 96.0],
+  "scale": 2.6,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "sprout-rosette", "stage": 0, "swayRad": 0.0 },
+    { "phase": 1, "label": "closed-night-bud", "stage": 1, "swayRad": 0.12 },
+    { "phase": 2, "label": "yellow-flower", "stage": 2, "swayRad": -0.1 },
+    { "phase": 3, "label": "white-pappus", "stage": 3, "swayRad": 0.15 }
+  ]
+}

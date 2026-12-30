@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 3,
+  "packId": "community.woodland-hedgehog",
+  "kind": "addon",
+  "name": "Woodland Hedgehog",
+  "names": {
+    "ru": "Лесной ёжик"
+  },
+  "version": "1.0.0",
+  "author": "Seasonify",
+  "description": "Adds a friendly sprite-sheet woodland hedgehog that trots along your taskbar and curls into a spiky ball when your cursor gets close.",
+  "regions": ["*"],
+  "seasons": ["winter", "spring", "summer", "autumn"],
+  "animations": [
+    {
+      "id": "hedgehog.idle",
+      "durationSec": 0.8,
+      "loopMode": "loop",
+      "spriteFrames": [
+        { "col": 0, "row": 0, "durationSec": 0.8 }
+      ]
+    },
+    {
+      "id": "hedgehog.walk",
+      "durationSec": 0.6,
+      "loopMode": "loop",
+      "spriteFrames": [
+        { "col": 1, "row": 0, "durationSec": 0.15 },
+        { "col": 0, "row": 0, "durationSec": 0.15 },
+        { "col": 0, "row": 1, "durationSec": 0.15 },
+        { "col": 0, "row": 0, "durationSec": 0.15 }
+      ]
+    },
+    {
+      "id": "hedgehog.curl",
+      "durationSec": 0.8,
+      "loopMode": "loop",
+      "spriteFrames": [
+        { "col": 1, "row": 1, "durationSec": 0.8 }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "critter.woodland-hedgehog",
+      "category": "groundCritter",
+      "name": "Woodland Hedgehog",
+      "names": {
+        "ru": "Лесной ёжик"
+      },
+      "regions": ["*"],
+      "seasons": ["winter", "spring", "summer", "autumn"],
+      "tags": ["critter", "walker", "hedgehog"],
+      "sizeDip": [44.0, 32.0],
+      "scaleRange": [0.34, 0.40],
+      "genomeRanges": {
+        "sizeJitter": [0.95, 1.05],
+        "tempoRange": [0.9, 1.15]
+      },
+      "zLayer": 14,
+      "spawn": {
+        "count": 1,
+        "minPerMonitor": 1,
+        "maxPerMonitor": 1,
+        "respawnDelaySec": 4.0,
+        "surfaces": {
+          "taskbarTop": 1.0
+        },
+        "seasons": ["winter", "spring", "summer", "autumn"]
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 42.0,
+        "runSpeedDipS": 72.0,
+        "crossMonitors": true,
+        "canClimbWindowSides": false,
+        "allowedSurfaces": "taskbarGround"
+      },
+      "behaviors": [
+        {
+          "id": "curl-on-cursor",
+          "priority": 60,
+          "cooldownSec": 1.5,
+          "maxDurationSec": 4.0,
+          "when": {
+            "kind": "cursorWithin",
+            "radiusDip": 72.0
+          },
+          "action": {
+            "kind": "restInPlace",
+            "clip": "hedgehog.curl",
+            "minSec": 1.8,
+            "maxSec": 3.2
+          }
+        },
+        {
+          "id": "patrol-ground",
+          "priority": 10,
+          "cooldownSec": 0.5,
+          "maxDurationSec": 25.0,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "patrol",
+            "pauseSec": 2.4
+          }
+        }
+      ],
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "hedgehog.png",
+        "frameWPx": 128,
+        "frameHPx": 96,
+        "pixelArt": false
+      },
+      "animMap": {
+        "idle": "hedgehog.idle",
+        "move": "hedgehog.walk",
+        "interact": "hedgehog.curl"
+      }
+    }
+  ]
+}

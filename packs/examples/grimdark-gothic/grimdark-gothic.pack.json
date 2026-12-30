@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 3,
+  "packId": "grimdark-gothic",
+  "kind": "world",
+  "names": {
+    "en": "The Vermilion Court",
+    "ru": "Багряный двор"
+  },
+  "version": "1.0.0",
+  "regions": [
+    "*"
+  ],
+  "seasons": [
+    "winter",
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    {
+      "id": "grimdark:seat"
+    }
+  ],
+  "particles": [
+    {
+      "id": "grimdark.ash",
+      "shape": {
+        "kind": "dot"
+      },
+      "sizeDip": [1, 3],
+      "colors": [
+        "#A49B90",
+        "#695859"
+      ],
+      "velocityYDipS": [30, 55],
+      "gravityDipS2": 30,
+      "lifetimeSec": [8, 12]
+    },
+    {
+      "id": "grimdark.blood-drop",
+      "shape": {
+        "kind": "dot"
+      },
+      "sizeDip": [1, 3],
+      "colors": [
+        "#B51623"
+      ],
+      "velocityYDipS": [95, 120],
+      "gravityDipS2": 95,
+      "lifetimeSec": [8, 12]
+    }
+  ],
+  "weather": [
+    {
+      "when": {},
+      "precipitation": [
+        {
+          "particle": "grimdark.ash",
+          "ratePerSecPerKpx": 12,
+          "intensityFrom": "constant"
+        }
+      ],
+      "atmosphere": [
+        "grimdark.haze",
+        "grimdark.red"
+      ]
+    }
+  ],
+  "atmosphere": [
+    {
+      "id": "grimdark.haze",
+      "kind": "fogBank",
+      "density": 0.55,
+      "colors": [
+        "#7D1125",
+        "#41091E"
+      ],
+      "heightFraction": 0.3,
+      "driftDipS": 6
+    },
+    {
+      "id": "grimdark.red",
+      "kind": "tint",
+      "colorHex": "#A61928",
+      "alpha": 0.12
+    }
+  ],
+  "decor": [
+    {
+      "id": "grimdark.vines",
+      "kind": "strand",
+      "attachTo": [
+        "windowTop",
+        "screenTop"
+      ],
+      "cuttable": true,
+      "cut": {
+        "byCursor": true,
+        "minCursorSpeedDipS": 600,
+        "piece": "grimdark.gut-piece"
+      },
+      "swayPhysics": {
+        "spring": 30,
+        "damping": 4,
+        "windowFactor": 10,
+        "cursorFactor": 0.04,
+        "maxSwayDip": 10
+      },
+      "strand": {
+        "spanDip": 90,
+        "segmentDip": 10,
+        "sagDip": 28,
+        "windFactor": 0.04,
+        "rope": {
+          "widthDip": 5,
+          "colors": [
+            "#741023"
+          ]
+        },
+        "ornaments": [
+          {
+            "everyDip": 45,
+            "radiusDip": 4,
+            "shape": {
+              "kind": "dot"
+            },
+            "colors": [
+              "#9F162A"
+            ],
+            "emitter": {
+              "particle": "grimdark.blood-drop",
+              "ratePerSec": 0.6
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "rigs": [
+    {
+      "id": "grimdark.gut-piece",
+      "defaultPalette": {
+        "body": "#9D1639",
+        "shadow": "#260F22",
+        "light": "#E74535"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -3,
+              "rx": 8,
+              "ry": 3,
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 4,
+              "cy": -5,
+              "rx": 2,
+              "ry": 2,
+              "colorSlot": "light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grimdark.skull",
+      "defaultPalette": {
+        "body": "#D7CBB1",
+        "shadow": "#260F22",
+        "light": "#E74535"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -10,
+              "rx": 10,
+              "ry": 9,
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -4,
+              "rx": 6,
+              "ry": 4,
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": -4,
+              "cy": -10,
+              "rx": 3,
+              "ry": 3,
+              "colorSlot": "shadow"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 4,
+              "cy": -10,
+              "rx": 3,
+              "ry": 3,
+              "colorSlot": "shadow"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 4,
+              "cy": -10,
+              "rx": 1,
+              "ry": 1,
+              "colorSlot": "light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grimdark.crawler",
+      "defaultPalette": {
+        "body": "#835452",
+        "shadow": "#260F22",
+        "light": "#E74535"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [-14, 0],
+                [-8, -14],
+                [4, -10],
+                [13, 0],
+                [0, -4]
+              ],
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 7,
+              "cy": -9,
+              "rx": 6,
+              "ry": 5,
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 10,
+              "cy": -10,
+              "rx": 2,
+              "ry": 1,
+              "colorSlot": "light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grimdark.throne",
+      "defaultPalette": {
+        "body": "#6E4252",
+        "shadow": "#260F22",
+        "light": "#E74535"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [-23, 0],
+                [-23, -48],
+                [-12, -35],
+                [0, -62],
+                [12, -35],
+                [23, -48],
+                [23, 0]
+              ],
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -28,
+              "rx": 12,
+              "ry": 19,
+              "colorSlot": "shadow"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -45,
+              "rx": 3,
+              "ry": 5,
+              "colorSlot": "light"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "id": "grimdark.watch",
+      "durationSec": 1,
+      "loopMode": "loop",
+      "boneTracks": [
+        {
+          "bone": "root",
+          "keyframes": [
+            {
+              "timeSec": 0,
+              "offset": [0, 0]
+            },
+            {
+              "timeSec": 0.5,
+              "offset": [0, -2]
+            },
+            {
+              "timeSec": 1,
+              "offset": [0, 0]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "grimdark.gut-piece",
+      "names": {
+        "en": "Fallen sinew",
+        "ru": "Оборванная жила"
+      },
+      "category": "prop",
+      "sizeDip": [16, 7],
+      "spawn": {
+        "count": 0,
+        "explicitOnly": true
+      },
+      "locomotion": {
+        "kind": "ballistic",
+        "gravityDipS2": 460
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "grimdark.gut-piece"
+      },
+      "flags": {
+        "evictable": true,
+        "internal": true
+      }
+    },
+    {
+      "id": "grimdark.skull",
+      "names": {
+        "en": "Vault sentinel",
+        "ru": "Страж свода"
+      },
+      "category": "bird",
+      "sizeDip": [20, 20],
+      "spawn": {
+        "count": 2,
+        "surfaces": {
+          "taskbarTop": 1
+        }
+      },
+      "locomotion": {
+        "kind": "percher",
+        "hopSpeedDipS": 48,
+        "flightSpeedDipS": 150
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "grimdark.skull"
+      },
+      "behaviors": [
+        {
+          "id": "watch",
+          "priority": 30,
+          "cooldownSec": 2,
+          "maxDurationSec": 8,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "grimdark:seat",
+            "radiusDip": 650,
+            "requiresFreeSocket": "perch"
+          },
+          "action": {
+            "kind": "useSocket",
+            "targetTag": "grimdark:seat",
+            "socketKind": "perch",
+            "maxTravelSec": 5,
+            "dwellSec": 2,
+            "performClip": "grimdark.watch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grimdark.crawler",
+      "names": {
+        "en": "Cinderling",
+        "ru": "Уголёк"
+      },
+      "category": "groundCritter",
+      "sizeDip": [28, 14],
+      "spawn": {
+        "count": 1,
+        "surfaces": {
+          "taskbarTop": 1
+        }
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 36,
+        "runSpeedDipS": 110
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "grimdark.crawler"
+      },
+      "behaviors": [
+        {
+          "id": "avoid-pointer",
+          "priority": 150,
+          "cooldownSec": 0.1,
+          "maxDurationSec": 2,
+          "when": {"kind": "cursorWithin", "radiusDip": 120},
+          "action": {"kind": "evadeCursor", "exitRadiusDip": 160}
+        },
+        {
+          "id": "flee",
+          "priority": 80,
+          "cooldownSec": 1,
+          "maxDurationSec": 3,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "evadeTags",
+            "threatTags": [
+              "cursor"
+            ],
+            "triggerRadiusDip": 120,
+            "exitRadiusDip": 160,
+            "fleeMode": "runAway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grimdark.throne",
+      "names": {
+        "en": "Thorn throne",
+        "ru": "Терновый трон"
+      },
+      "category": "structure",
+      "sizeDip": [46, 62],
+      "spawn": {
+        "count": 1,
+        "surfaces": {
+          "taskbarTop": 1
+        }
+      },
+      "locomotion": {
+        "kind": "staticAnchored",
+        "anchor": "taskbarGround"
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "grimdark.throne"
+      },
+      "tags": [
+        "grimdark:seat"
+      ],
+      "sockets": [
+        {
+          "id": "left",
+          "kind": "perch",
+          "offsetDip": [-22, -48]
+        },
+        {
+          "id": "right",
+          "kind": "perch",
+          "offsetDip": [22, -48]
+        }
+      ]
+    }
+  ]
+}

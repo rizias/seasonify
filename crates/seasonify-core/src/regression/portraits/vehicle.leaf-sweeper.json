@@ -1,0 +1,14 @@
+{
+  "speciesId": "vehicle.leaf-sweeper",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [56.0, 92.0],
+  "scale": 1.6,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "sweep-0", "brushAngle": 0.0, "beaconPhase": 0.0 },
+    { "phase": 1, "label": "sweep-1", "brushAngle": 0.4, "beaconPhase": 0.3 },
+    { "phase": 2, "label": "sweep-2", "brushAngle": 0.8, "beaconPhase": 0.6 },
+    { "phase": 3, "label": "sweep-3", "brushAngle": 1.2, "beaconPhase": 0.9 }
+  ]
+}

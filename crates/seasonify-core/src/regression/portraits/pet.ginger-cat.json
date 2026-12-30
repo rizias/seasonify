@@ -1,0 +1,14 @@
+{
+  "speciesId": "pet.ginger-cat",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [64.0, 92.0],
+  "scale": 1.8,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "standing-alert", "walkPhase": 0.0, "sleeping": false, "tailPhase": 0.0 },
+    { "phase": 1, "label": "walking-stride-a", "walkPhase": 1.3, "sleeping": false, "tailPhase": 0.9 },
+    { "phase": 2, "label": "walking-stride-b", "walkPhase": 4.4, "sleeping": false, "tailPhase": 2.1 },
+    { "phase": 3, "label": "curled-sleeping", "walkPhase": 0.0, "sleeping": true, "tailPhase": 0.5 }
+  ]
+}

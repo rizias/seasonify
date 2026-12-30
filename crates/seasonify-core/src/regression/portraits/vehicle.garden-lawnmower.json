@@ -1,0 +1,14 @@
+{
+  "speciesId": "vehicle.garden-lawnmower",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [72.0, 92.0],
+  "scale": 1.8,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "mow-0", "wheelAngle": 0.0, "bladePhase": 0.0 },
+    { "phase": 1, "label": "mow-1", "wheelAngle": 0.8, "bladePhase": 0.3 },
+    { "phase": 2, "label": "mow-2", "wheelAngle": 1.6, "bladePhase": 0.6 },
+    { "phase": 3, "label": "mow-3", "wheelAngle": 2.4, "bladePhase": 0.9 }
+  ]
+}

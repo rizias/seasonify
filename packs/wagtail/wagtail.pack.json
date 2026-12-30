@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 3,
+  "packId": "community.white-wagtail",
+  "name": "White Wagtail",
+  "names": {
+    "en": "White Wagtail",
+    "ru": "Белая трясогузка"
+  },
+  "version": "1.0.0",
+  "animations": [
+    {
+      "id": "wagtail.idle",
+      "durationSec": 1.0,
+      "poseTag": "perched",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.36
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "durationSec": 0.11
+        },
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.09
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "durationSec": 0.11
+        },
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.16
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "durationSec": 0.17
+        }
+      ]
+    },
+    {
+      "id": "wagtail.hop",
+      "durationSec": 1.0,
+      "poseTag": "walking",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.16
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "durationSec": 0.52
+        },
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.32
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "eurasia.white-wagtail",
+      "name": "White Wagtail",
+      "names": {
+        "en": "White Wagtail",
+        "ru": "Белая трясогузка"
+      },
+      "regionLabels": {
+        "en": "Eurasia & Europe · Spring–Autumn",
+        "ru": "Евразия и Европа · Весна–Осень"
+      },
+      "regions": [
+        "RU",
+        "BY",
+        "KZ",
+        "UA",
+        "PL",
+        "DE",
+        "FR",
+        "GB",
+        "FI",
+        "SE",
+        "NO",
+        "*"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "category": "bird",
+      "gate": "builtin.titmouse-at-cursor",
+      "aliases": [
+        "wagtail",
+        "white-wagtail"
+      ],
+      "tags": [
+        "bird",
+        "songbird",
+        "flocking"
+      ],
+      "sizeDip": [
+        28,
+        22
+      ],
+      "scaleRange": [
+        0.31,
+        0.34
+      ],
+      "zLayer": 11,
+      "spawn": {
+        "count": 1,
+        "seasons": [
+          "spring",
+          "summer",
+          "autumn"
+        ]
+      },
+      "locomotion": {
+        "kind": "percher",
+        "hopSpeedDipS": 112,
+        "flightSpeedDipS": 235,
+        "canClingVertical": false,
+        "affectedByWind": 0.65,
+        "groundGait": "walk"
+      },
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "wagtail.png",
+        "frameWPx": 128,
+        "frameHPx": 128,
+        "pixelArt": false,
+        "attachmentRigId": "core.carried-parts",
+        "attachmentOffsetDip": [
+          16.5,
+          -19.5
+        ],
+        "headAnchors": {
+          "default": {
+            "u": 0.688,
+            "v": 0.406,
+            "scale": 0.88,
+            "rotDeg": 0.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.688,
+              "v": 0.406,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "1": {
+              "u": 0.723,
+              "v": 0.391,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "2": {
+              "u": 0.531,
+              "v": 0.594,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.688,
+              "v": 0.406,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "0,1": {
+              "u": 0.688,
+              "v": 0.43,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "0,2": {
+              "u": 0.711,
+              "v": 0.461,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "0,3": {
+              "u": 0.758,
+              "v": 0.625,
+              "scale": 0.88,
+              "rotDeg": 0.0
+            },
+            "1,0": {
+              "u": 0.723,
+              "v": 0.391,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "1,1": {
+              "u": 0.723,
+              "v": 0.391,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "1,2": {
+              "u": 0.723,
+              "v": 0.391,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "1,3": {
+              "u": 0.723,
+              "v": 0.391,
+              "scale": 0.84,
+              "rotDeg": 10.0
+            },
+            "2,0": {
+              "u": 0.531,
+              "v": 0.594,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            },
+            "2,1": {
+              "u": 0.5,
+              "v": 0.57,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            },
+            "2,2": {
+              "u": 0.625,
+              "v": 0.422,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            },
+            "2,3": {
+              "u": 0.656,
+              "v": 0.391,
+              "scale": 0.88,
+              "rotDeg": 10.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "wagtail.idle",
+        "move": "wagtail.hop",
+        "airborne": "core.sprite-bird.fly",
+        "interact": "core.sprite-bird.peck",
+        "burrow": "core.sprite-bird.dig",
+        "sleep": "core.sprite-bird.sleep",
+        "react": "core.sprite-bird.chirp"
+      },
+      "behaviors": [
+        {
+          "id": "evade-ground",
+          "priority": 140,
+          "cooldownSec": 0.5,
+          "maxDurationSec": 3.0,
+          "when": {
+            "kind": "entityWithTagApproaching",
+            "tag": "hazard:ground",
+            "radiusDip": 140
+          },
+          "action": {
+            "kind": "evadeTags",
+            "threatTags": [
+              "hazard:ground"
+            ],
+            "triggerRadiusDip": 140,
+            "exitRadiusDip": 210,
+            "fleeMode": "flyAway"
+          }
+        },
+        {
+          "id": "startle",
+          "priority": 120,
+          "cooldownSec": 1.0,
+          "maxDurationSec": 3.0,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "prankster:honk",
+            "radiusDip": 165
+          },
+          "action": {
+            "kind": "evadeTags",
+            "threatTags": [
+              "prankster:honk"
+            ],
+            "triggerRadiusDip": 140,
+            "exitRadiusDip": 210,
+            "fleeMode": "flyAway"
+          }
+        },
+        {
+          "id": "forage",
+          "priority": 60,
+          "cooldownSec": 2.0,
+          "maxDurationSec": 6.0,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "prey:worm",
+            "radiusDip": 260
+          },
+          "action": {
+            "kind": "approachAndInteract",
+            "targetTag": "prey:worm",
+            "stopDistDip": 22,
+            "clip": "core.sprite-bird.peck"
+          }
+        },
+        {
+          "id": "perch",
+          "priority": 35,
+          "cooldownSec": 4.0,
+          "maxDurationSec": 8.0,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "tree",
+            "radiusDip": 380,
+            "requiresFreeSocket": "perch"
+          },
+          "action": {
+            "kind": "useSocket",
+            "targetTag": "tree",
+            "socketKind": "perch",
+            "maxTravelSec": 4.0,
+            "dwellSec": 2.0,
+            "performClip": "wagtail.idle"
+          }
+        }
+      ]
+    }
+  ]
+}

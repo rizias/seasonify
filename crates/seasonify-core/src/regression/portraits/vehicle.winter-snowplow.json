@@ -1,0 +1,14 @@
+{
+  "speciesId": "vehicle.winter-snowplow",
+  "canvasSizePx": [128, 128],
+  "dpi": 132,
+  "anchorPx": [12.0, 92.0],
+  "scale": 1.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "plow-0", "animPhase": 0.0 },
+    { "phase": 1, "label": "plow-1", "animPhase": 0.9 },
+    { "phase": 2, "label": "plow-2", "animPhase": 1.8 },
+    { "phase": 3, "label": "plow-3", "animPhase": 2.7 }
+  ]
+}

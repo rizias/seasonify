@@ -1,0 +1,116 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: "Semver bump ('keep' for initial v0.1.0)"
+        type: choice
+        options: [patch, minor, major, keep]
+        default: patch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Playwright for browser E2E
+        run: npm install --global playwright
+
+      - name: Commit identity
+        shell: pwsh
+        run: |
+          git config user.name "rizias"
+          git config user.email "42223893+rizias@users.noreply.github.com"
+
+      - name: Run all 7 quality gates
+        shell: pwsh
+        run: .\scripts\check.ps1
+
+      - name: Bump version and update CHANGELOG
+        id: version
+        shell: pwsh
+        run: |
+          $ver = (node scripts/release-bump.mjs "${{ inputs.bump }}").Trim()
+          if ($LASTEXITCODE -ne 0 -or [string]::IsNullOrWhiteSpace($ver)) {
+            throw "release-bump.mjs failed"
+          }
+          $tag = "v$ver"
+          git rev-parse -q --verify "refs/tags/$tag" | Out-Null
+          if ($LASTEXITCODE -eq 0) {
+            throw "Tag $tag already exists"
+          }
+          cargo check --workspace
+          if ($LASTEXITCODE -ne 0) { throw "cargo check failed after version bump" }
+          $env:npm_package_version = $ver
+          node scripts/changelog-release.mjs
+          if ($LASTEXITCODE -ne 0) { throw "changelog-release.mjs failed" }
+          $raw = Get-Content -Path "CHANGELOG.md" -Raw -Encoding UTF8
+          $pattern = "(?m)^## \[$([regex]::Escape($ver))\] [^\r\n]*\r?\n([\s\S]*?)(?=^## \[|\z)"
+          if ($raw -notmatch $pattern) {
+            throw "CHANGELOG.md missing section [$ver]"
+          }
+          $notes = $Matches[1].Trim()
+          if ([string]::IsNullOrWhiteSpace($notes)) {
+            throw "CHANGELOG.md section [$ver] is empty"
+          }
+          $notesPath = Join-Path $env:RUNNER_TEMP "release-notes.md"
+          Set-Content -Path $notesPath -Value $notes -Encoding UTF8
+          "version=$ver" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding UTF8
+          "tag=v$ver" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding UTF8
+
+      - name: Build and audit portable ZIP
+        shell: pwsh
+        run: |
+          $ver = "${{ steps.version.outputs.version }}"
+          .\scripts\package-zip.ps1 -Version "$ver"
+          if ($LASTEXITCODE -ne 0) { throw "package-zip.ps1 failed" }
+          node scripts/test-e2e-webui.mjs --exe "target/release/Seasonify.exe"
+          if ($LASTEXITCODE -ne 0) { throw "release E2E failed" }
+          $zip = "dist\Seasonify-v$ver-win-x64-portable.zip"
+          $hash = (Get-FileHash -Path $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $(Split-Path -Leaf $zip)" | Set-Content -Path "$zip.sha256" -Encoding ASCII
+
+      - name: Commit, tag, push, and publish GitHub Release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ver = "${{ steps.version.outputs.version }}"
+          $tag = "${{ steps.version.outputs.tag }}"
+          git add Cargo.toml Cargo.lock assets/Seasonify.rc CHANGELOG.md
+          if ($LASTEXITCODE -ne 0) { throw "git add failed" }
+          $staged = git diff --cached --name-only
+          if ($staged) {
+            git commit -m $tag
+            if ($LASTEXITCODE -ne 0) { throw "git commit failed" }
+          }
+          git tag -a $tag -m "Release $tag"
+          if ($LASTEXITCODE -ne 0) { throw "git tag failed" }
+          git push origin HEAD:main $tag
+          if ($LASTEXITCODE -ne 0) { throw "git push failed" }
+          $zip = "dist\Seasonify-v$ver-win-x64-portable.zip"
+          $notesPath = Join-Path $env:RUNNER_TEMP "release-notes.md"
+          gh release create $tag $zip "$zip.sha256" --verify-tag --title $tag --notes-file $notesPath
+          if ($LASTEXITCODE -ne 0) { throw "gh release create failed" }

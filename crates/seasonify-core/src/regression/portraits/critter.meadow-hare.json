@@ -1,0 +1,14 @@
+{
+  "speciesId": "critter.meadow-hare",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [64.0, 88.0],
+  "scale": 1.9,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "summer-resting", "hopPhase": 0.0, "winterCoat": false, "airborne": false, "sheltered": false },
+    { "phase": 1, "label": "summer-leaping", "hopPhase": 1.57, "winterCoat": false, "airborne": true, "sheltered": false },
+    { "phase": 2, "label": "winter-resting", "hopPhase": 0.4, "winterCoat": true, "airborne": false, "sheltered": false },
+    { "phase": 3, "label": "winter-sheltered", "hopPhase": 0.0, "winterCoat": true, "airborne": false, "sheltered": true }
+  ]
+}

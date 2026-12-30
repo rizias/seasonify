@@ -1,0 +1,3136 @@
+{
+  "schemaVersion": 3,
+  "packId": "hedgehog-tale",
+  "kind": "addon",
+  "names": {
+    "en": "Hedgehog & Bear Cub",
+    "ru": "Ёжик и Медвежонок"
+  },
+  "version": "0.1.0",
+  "author": "Seasonify",
+  "description": "Poetic storybook addon inspired by 1975 paper-cutout & chalk-pastel animation: Hedgehog with his bundle (walking, raising a firefly, lying on his back watching stars, sharing tea), Bear Cub lighting his lantern and sipping warm tea, White Horse in the fog, small flying Mist Owl, and the Giant Shaggy Filin.",
+  "regions": [
+    "*"
+  ],
+  "seasons": [
+    "winter",
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "particles": [
+    {
+      "id": "tale.star",
+      "shape": {
+        "kind": "spark"
+      },
+      "colors": [
+        "#FFFBE0",
+        "#FFEFA8",
+        "#FFFFFF"
+      ],
+      "sizeDip": [
+        3.2,
+        5.8
+      ],
+      "alpha": [
+        0.72,
+        0.98
+      ],
+      "velocityYDipS": [
+        -18,
+        -8
+      ],
+      "gravityDipS2": 0,
+      "drag": 0.35,
+      "windFactor": 0.15,
+      "flutter": 0.45,
+      "lifetimeSec": [
+        2.4,
+        4.2
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "id": "tale.hedgehog.idle",
+      "durationSec": 3.2,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 8,
+          "row": 4,
+          "durationSec": 1.1
+        },
+        {
+          "col": 9,
+          "row": 4,
+          "durationSec": 0.5
+        },
+        {
+          "col": 10,
+          "row": 4,
+          "durationSec": 1.1
+        },
+        {
+          "col": 11,
+          "row": 4,
+          "durationSec": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tale.hedgehog.walk",
+      "durationSec": 0.96,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 3,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 4,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 5,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 6,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 7,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 8,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 9,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 10,
+          "row": 0,
+          "durationSec": 0.08
+        },
+        {
+          "col": 11,
+          "row": 0,
+          "durationSec": 0.08
+        }
+      ]
+    },
+    {
+      "id": "tale.hedgehog.peer",
+      "durationSec": 3.6,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 1,
+          "durationSec": 0.16
+        },
+        {
+          "col": 1,
+          "row": 1,
+          "durationSec": 0.16
+        },
+        {
+          "col": 2,
+          "row": 1,
+          "durationSec": 0.18
+        },
+        {
+          "col": 3,
+          "row": 1,
+          "durationSec": 0.2
+        },
+        {
+          "col": 4,
+          "row": 1,
+          "durationSec": 0.24
+        },
+        {
+          "col": 5,
+          "row": 1,
+          "durationSec": 0.24
+        },
+        {
+          "col": 6,
+          "row": 1,
+          "durationSec": 0.28
+        },
+        {
+          "col": 7,
+          "row": 1,
+          "durationSec": 0.28
+        },
+        {
+          "col": 8,
+          "row": 1,
+          "durationSec": 0.28
+        },
+        {
+          "col": 9,
+          "row": 1,
+          "durationSec": 0.28
+        },
+        {
+          "col": 10,
+          "row": 1,
+          "durationSec": 0.26
+        },
+        {
+          "col": 11,
+          "row": 1,
+          "durationSec": 0.24
+        },
+        {
+          "col": 8,
+          "row": 1,
+          "durationSec": 0.2
+        },
+        {
+          "col": 4,
+          "row": 1,
+          "durationSec": 0.2
+        },
+        {
+          "col": 2,
+          "row": 1,
+          "durationSec": 0.2
+        },
+        {
+          "col": 0,
+          "row": 1,
+          "durationSec": 0.2
+        }
+      ]
+    },
+    {
+      "id": "tale.hedgehog.lie_stars",
+      "durationSec": 6.4,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 3,
+          "durationSec": 0.35
+        },
+        {
+          "col": 1,
+          "row": 3,
+          "durationSec": 0.32
+        },
+        {
+          "col": 2,
+          "row": 3,
+          "durationSec": 0.32
+        },
+        {
+          "col": 3,
+          "row": 3,
+          "durationSec": 0.32
+        },
+        {
+          "col": 4,
+          "row": 3,
+          "durationSec": 0.36
+        },
+        {
+          "col": 5,
+          "row": 3,
+          "durationSec": 0.36
+        },
+        {
+          "col": 6,
+          "row": 3,
+          "durationSec": 0.36
+        },
+        {
+          "col": 7,
+          "row": 3,
+          "durationSec": 0.42
+        },
+        {
+          "col": 8,
+          "row": 3,
+          "durationSec": 0.42
+        },
+        {
+          "col": 9,
+          "row": 3,
+          "durationSec": 0.46
+        },
+        {
+          "col": 10,
+          "row": 3,
+          "durationSec": 0.48
+        },
+        {
+          "col": 11,
+          "row": 3,
+          "durationSec": 0.5
+        },
+        {
+          "col": 9,
+          "row": 3,
+          "durationSec": 0.42
+        },
+        {
+          "col": 11,
+          "row": 3,
+          "durationSec": 0.46
+        },
+        {
+          "col": 7,
+          "row": 3,
+          "durationSec": 0.35
+        },
+        {
+          "col": 3,
+          "row": 3,
+          "durationSec": 0.25
+        },
+        {
+          "col": 0,
+          "row": 3,
+          "durationSec": 0.25
+        }
+      ]
+    },
+    {
+      "id": "tale.hedgehog.join_tea",
+      "durationSec": 8.4,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 1,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "durationSec": 0.5
+        },
+        {
+          "col": 3,
+          "row": 2,
+          "durationSec": 0.55
+        },
+        {
+          "col": 4,
+          "row": 2,
+          "durationSec": 0.65
+        },
+        {
+          "col": 5,
+          "row": 2,
+          "durationSec": 0.7
+        },
+        {
+          "col": 6,
+          "row": 2,
+          "durationSec": 0.65
+        },
+        {
+          "col": 7,
+          "row": 2,
+          "durationSec": 0.6
+        },
+        {
+          "col": 8,
+          "row": 2,
+          "durationSec": 0.65
+        },
+        {
+          "col": 9,
+          "row": 2,
+          "durationSec": 0.7
+        },
+        {
+          "col": 10,
+          "row": 2,
+          "durationSec": 0.85
+        },
+        {
+          "col": 11,
+          "row": 2,
+          "durationSec": 0.9
+        },
+        {
+          "col": 9,
+          "row": 2,
+          "durationSec": 0.4
+        },
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 0.35
+        }
+      ]
+    },
+    {
+      "id": "tale.hedgehog.look_screen",
+      "durationSec": 3.2,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 4,
+          "durationSec": 0.4
+        },
+        {
+          "col": 1,
+          "row": 4,
+          "durationSec": 0.4
+        },
+        {
+          "col": 2,
+          "row": 4,
+          "durationSec": 0.45
+        },
+        {
+          "col": 3,
+          "row": 4,
+          "durationSec": 0.45
+        },
+        {
+          "col": 4,
+          "row": 4,
+          "durationSec": 0.3
+        },
+        {
+          "col": 5,
+          "row": 4,
+          "durationSec": 0.25
+        },
+        {
+          "col": 6,
+          "row": 4,
+          "durationSec": 0.45
+        },
+        {
+          "col": 7,
+          "row": 4,
+          "durationSec": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tale.bear.idle",
+      "durationSec": 3.2,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 4,
+          "durationSec": 1.1
+        },
+        {
+          "col": 1,
+          "row": 4,
+          "durationSec": 0.5
+        },
+        {
+          "col": 2,
+          "row": 4,
+          "durationSec": 1.1
+        },
+        {
+          "col": 3,
+          "row": 4,
+          "durationSec": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tale.bear.walk",
+      "durationSec": 1.08,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.18
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "durationSec": 0.18
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "durationSec": 0.18
+        },
+        {
+          "col": 4,
+          "row": 0,
+          "durationSec": 0.18
+        },
+        {
+          "col": 5,
+          "row": 0,
+          "durationSec": 0.18
+        },
+        {
+          "col": 6,
+          "row": 0,
+          "durationSec": 0.18
+        }
+      ]
+    },
+    {
+      "id": "tale.bear.sit_and_light",
+      "durationSec": 2.4,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 0.35
+        },
+        {
+          "col": 1,
+          "row": 2,
+          "durationSec": 0.42
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 3,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 4,
+          "row": 2,
+          "durationSec": 0.4
+        },
+        {
+          "col": 5,
+          "row": 2,
+          "durationSec": 0.33
+        }
+      ]
+    },
+    {
+      "id": "tale.bear.tea",
+      "durationSec": 6.6,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 3,
+          "durationSec": 0.5
+        },
+        {
+          "col": 1,
+          "row": 3,
+          "durationSec": 0.45
+        },
+        {
+          "col": 2,
+          "row": 3,
+          "durationSec": 0.5
+        },
+        {
+          "col": 3,
+          "row": 3,
+          "durationSec": 0.55
+        },
+        {
+          "col": 4,
+          "row": 3,
+          "durationSec": 0.55
+        },
+        {
+          "col": 5,
+          "row": 3,
+          "durationSec": 0.55
+        },
+        {
+          "col": 6,
+          "row": 3,
+          "durationSec": 0.65
+        },
+        {
+          "col": 7,
+          "row": 3,
+          "durationSec": 0.6
+        },
+        {
+          "col": 8,
+          "row": 3,
+          "durationSec": 0.5
+        },
+        {
+          "col": 9,
+          "row": 3,
+          "durationSec": 0.55
+        },
+        {
+          "col": 10,
+          "row": 3,
+          "durationSec": 0.6
+        },
+        {
+          "col": 11,
+          "row": 3,
+          "durationSec": 0.6
+        }
+      ]
+    },
+    {
+      "id": "tale.bear.pack_and_stand",
+      "durationSec": 2.4,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 6,
+          "row": 2,
+          "durationSec": 0.35
+        },
+        {
+          "col": 7,
+          "row": 2,
+          "durationSec": 0.4
+        },
+        {
+          "col": 8,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 9,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 10,
+          "row": 2,
+          "durationSec": 0.42
+        },
+        {
+          "col": 11,
+          "row": 2,
+          "durationSec": 0.33
+        }
+      ]
+    },
+    {
+      "id": "tale.bear.look_screen",
+      "durationSec": 3.8,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 1,
+          "durationSec": 0.22
+        },
+        {
+          "col": 1,
+          "row": 1,
+          "durationSec": 0.24
+        },
+        {
+          "col": 2,
+          "row": 1,
+          "durationSec": 0.24
+        },
+        {
+          "col": 3,
+          "row": 1,
+          "durationSec": 0.3
+        },
+        {
+          "col": 4,
+          "row": 1,
+          "durationSec": 0.35
+        },
+        {
+          "col": 5,
+          "row": 1,
+          "durationSec": 0.38
+        },
+        {
+          "col": 6,
+          "row": 1,
+          "durationSec": 0.42
+        },
+        {
+          "col": 7,
+          "row": 1,
+          "durationSec": 0.42
+        },
+        {
+          "col": 8,
+          "row": 1,
+          "durationSec": 0.38
+        },
+        {
+          "col": 9,
+          "row": 1,
+          "durationSec": 0.32
+        },
+        {
+          "col": 10,
+          "row": 1,
+          "durationSec": 0.28
+        },
+        {
+          "col": 11,
+          "row": 1,
+          "durationSec": 0.25
+        }
+      ]
+    },
+    {
+      "id": "tale.horse.idle",
+      "durationSec": 3.6,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 1,
+          "durationSec": 1.0
+        },
+        {
+          "col": 1,
+          "row": 1,
+          "durationSec": 0.5
+        },
+        {
+          "col": 2,
+          "row": 1,
+          "durationSec": 0.6
+        },
+        {
+          "col": 3,
+          "row": 1,
+          "durationSec": 0.5
+        },
+        {
+          "col": 4,
+          "row": 1,
+          "durationSec": 0.5
+        },
+        {
+          "col": 5,
+          "row": 1,
+          "durationSec": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tale.horse.walk",
+      "durationSec": 1.2,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 3,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 4,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 5,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 6,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 7,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 8,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 9,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 10,
+          "row": 0,
+          "durationSec": 0.1
+        },
+        {
+          "col": 11,
+          "row": 0,
+          "durationSec": 0.1
+        }
+      ]
+    },
+    {
+      "id": "tale.owl.idle",
+      "durationSec": 4.42,
+      "loopMode": "loop",
+      "poseTag": "perched",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 2.4
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "durationSec": 0.22
+        },
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 1.8
+        }
+      ]
+    },
+    {
+      "id": "tale.owl.hop",
+      "durationSec": 1.28,
+      "loopMode": "loop",
+      "poseTag": "walking",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 3,
+          "durationSec": 0.32
+        },
+        {
+          "col": 1,
+          "row": 3,
+          "durationSec": 0.32
+        },
+        {
+          "col": 2,
+          "row": 3,
+          "durationSec": 0.32
+        },
+        {
+          "col": 3,
+          "row": 3,
+          "durationSec": 0.32
+        }
+      ]
+    },
+    {
+      "id": "tale.owl.fly",
+      "durationSec": 0.48,
+      "loopMode": "loop",
+      "poseTag": "flying",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 1,
+          "durationSec": 0.12
+        },
+        {
+          "col": 1,
+          "row": 1,
+          "durationSec": 0.12
+        },
+        {
+          "col": 2,
+          "row": 1,
+          "durationSec": 0.12
+        },
+        {
+          "col": 3,
+          "row": 1,
+          "durationSec": 0.12
+        }
+      ]
+    },
+    {
+      "id": "tale.owl.doze",
+      "durationSec": 1.8,
+      "loopMode": "loop",
+      "poseTag": "sleeping",
+      "spriteFrames": [
+        {
+          "col": 3,
+          "row": 0,
+          "durationSec": 1.8
+        }
+      ]
+    },
+    {
+      "id": "tale.owl.stare",
+      "durationSec": 3.04,
+      "loopMode": "once",
+      "poseTag": "perched",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 1.4
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "durationSec": 0.24
+        },
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 1.4
+        }
+      ]
+    },
+    {
+      "id": "tale.big_filin.idle",
+      "durationSec": 4.2,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 0.7
+        },
+        {
+          "col": 1,
+          "row": 2,
+          "durationSec": 0.5
+        },
+        {
+          "col": 2,
+          "row": 2,
+          "durationSec": 0.5
+        },
+        {
+          "col": 3,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 4,
+          "row": 2,
+          "durationSec": 0.4
+        },
+        {
+          "col": 3,
+          "row": 2,
+          "durationSec": 0.45
+        },
+        {
+          "col": 5,
+          "row": 2,
+          "durationSec": 0.55
+        },
+        {
+          "col": 0,
+          "row": 2,
+          "durationSec": 0.65
+        }
+      ]
+    },
+    {
+      "id": "tale.big_filin.walk",
+      "durationSec": 1.8,
+      "loopMode": "loop",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 1,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 2,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 3,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 4,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 5,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 6,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 7,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 8,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 9,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 10,
+          "row": 0,
+          "durationSec": 0.15
+        },
+        {
+          "col": 11,
+          "row": 0,
+          "durationSec": 0.15
+        }
+      ]
+    },
+    {
+      "id": "tale.big_filin.hoot_wings",
+      "durationSec": 3.8,
+      "loopMode": "once",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 1,
+          "durationSec": 0.2
+        },
+        {
+          "col": 1,
+          "row": 1,
+          "durationSec": 0.22
+        },
+        {
+          "col": 2,
+          "row": 1,
+          "durationSec": 0.24
+        },
+        {
+          "col": 3,
+          "row": 1,
+          "durationSec": 0.26
+        },
+        {
+          "col": 4,
+          "row": 1,
+          "durationSec": 0.3
+        },
+        {
+          "col": 5,
+          "row": 1,
+          "durationSec": 0.32
+        },
+        {
+          "col": 6,
+          "row": 1,
+          "durationSec": 0.34
+        },
+        {
+          "col": 7,
+          "row": 1,
+          "durationSec": 0.3
+        },
+        {
+          "col": 8,
+          "row": 1,
+          "durationSec": 0.28
+        },
+        {
+          "col": 9,
+          "row": 1,
+          "durationSec": 0.42
+        },
+        {
+          "col": 10,
+          "row": 1,
+          "durationSec": 0.46
+        },
+        {
+          "col": 11,
+          "row": 1,
+          "durationSec": 0.46
+        }
+      ]
+    },
+    {
+      "id": "tale.owl.curious",
+      "durationSec": 2.4,
+      "loopMode": "loop",
+      "poseTag": "pecking",
+      "spriteFrames": [
+        {
+          "col": 0,
+          "row": 4,
+          "durationSec": 0.55
+        },
+        {
+          "col": 1,
+          "row": 4,
+          "durationSec": 0.65
+        },
+        {
+          "col": 2,
+          "row": 4,
+          "durationSec": 0.65
+        },
+        {
+          "col": 3,
+          "row": 4,
+          "durationSec": 0.55
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "tale.hedgehog",
+      "category": "groundCritter",
+      "names": {
+        "en": "Hedgehog with Bundle",
+        "ru": "Ёжик с узелком"
+      },
+      "regionLabels": {
+        "en": "Misty Tale · Hedgehog & Bear Cub",
+        "ru": "Сказка в тумане · Ёжик и Медвежонок"
+      },
+      "regions": [
+        "*"
+      ],
+      "seasons": [
+        "winter",
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "tags": [
+        "critter",
+        "walker",
+        "hedgehog"
+      ],
+      "sizeDip": [
+        68,
+        68
+      ],
+      "scaleRange": [
+        0.48,
+        0.52
+      ],
+      "genomeRanges": {
+        "sizeJitter": [
+          0.97,
+          1.03
+        ],
+        "tempoRange": [
+          0.95,
+          1.05
+        ]
+      },
+      "zLayer": 15,
+      "spawn": {
+        "count": 1,
+        "minPerMonitor": 1,
+        "maxPerMonitor": 1,
+        "surfaces": {
+          "taskbarTop": 1.0
+        },
+        "seasons": [
+          "winter",
+          "spring",
+          "summer",
+          "autumn"
+        ]
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 34.0,
+        "runSpeedDipS": 54.0,
+        "crossMonitors": true,
+        "canClimbWindowSides": false,
+        "allowedSurfaces": "taskbarGround"
+      },
+      "behaviors": [
+        {
+          "id": "join-bear-for-tea",
+          "priority": 75,
+          "cooldownSec": 16.0,
+          "maxDurationSec": 20.0,
+          "when": {
+            "kind": "nearEntityWithTag",
+            "tag": "tea-host",
+            "radiusDip": 320.0
+          },
+          "action": {
+            "kind": "approachAndInteract",
+            "targetTag": "tea-host",
+            "stopDistDip": 68.0,
+            "clip": "tale.hedgehog.join_tea",
+            "run": false
+          }
+        },
+        {
+          "id": "hold-firefly-for-cursor",
+          "priority": 60,
+          "cooldownSec": 3.0,
+          "maxDurationSec": 5.5,
+          "when": {
+            "kind": "cursorWithin",
+            "radiusDip": 95.0
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.hedgehog.peer"
+          }
+        },
+        {
+          "id": "lie-back-watch-stars",
+          "priority": 52,
+          "cooldownSec": 18.0,
+          "maxDurationSec": 7.5,
+          "when": {
+            "kind": "chance",
+            "perSec": 0.045
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.hedgehog.lie_stars"
+          }
+        },
+        {
+          "id": "look-at-screen",
+          "priority": 45,
+          "cooldownSec": 16.0,
+          "maxDurationSec": 4.2,
+          "when": {
+            "kind": "chance",
+            "perSec": 0.04
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.hedgehog.look_screen"
+          }
+        },
+        {
+          "id": "stroll-mist",
+          "priority": 10,
+          "cooldownSec": 0.5,
+          "maxDurationSec": 28.0,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "patrol",
+            "pauseSec": 2.5
+          }
+        }
+      ],
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "tale_hedgehog.png",
+        "frameWPx": 180,
+        "frameHPx": 180,
+        "pixelArt": false,
+        "headAnchors": {
+          "default": {
+            "u": 0.493,
+            "v": 0.341,
+            "scale": 0.8,
+            "rotDeg": -6.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.493,
+              "v": 0.341,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "1": {
+              "u": 0.4,
+              "v": 0.386,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "2": {
+              "u": 0.511,
+              "v": 0.486,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "3": null,
+            "4": {
+              "u": 0.489,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.493,
+              "v": 0.341,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,1": {
+              "u": 0.482,
+              "v": 0.341,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,2": {
+              "u": 0.488,
+              "v": 0.347,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,3": {
+              "u": 0.499,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,4": {
+              "u": 0.499,
+              "v": 0.369,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,5": {
+              "u": 0.51,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,6": {
+              "u": 0.51,
+              "v": 0.347,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,7": {
+              "u": 0.51,
+              "v": 0.347,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,8": {
+              "u": 0.51,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,9": {
+              "u": 0.504,
+              "v": 0.363,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,10": {
+              "u": 0.504,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "0,11": {
+              "u": 0.493,
+              "v": 0.347,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "1,0": {
+              "u": 0.4,
+              "v": 0.386,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,1": {
+              "u": 0.394,
+              "v": 0.391,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,2": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,3": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,4": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,5": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,6": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,7": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,8": {
+              "u": 0.389,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,9": {
+              "u": 0.389,
+              "v": 0.402,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,10": {
+              "u": 0.4,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "1,11": {
+              "u": 0.4,
+              "v": 0.397,
+              "scale": 0.8,
+              "rotDeg": -3.0
+            },
+            "2,0": {
+              "u": 0.511,
+              "v": 0.486,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,1": {
+              "u": 0.522,
+              "v": 0.486,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,2": {
+              "u": 0.528,
+              "v": 0.475,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,3": {
+              "u": 0.528,
+              "v": 0.463,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,4": {
+              "u": 0.522,
+              "v": 0.463,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,5": {
+              "u": 0.522,
+              "v": 0.463,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,6": {
+              "u": 0.528,
+              "v": 0.475,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,7": {
+              "u": 0.522,
+              "v": 0.475,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,8": {
+              "u": 0.5,
+              "v": 0.475,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,9": {
+              "u": 0.472,
+              "v": 0.469,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,10": {
+              "u": 0.461,
+              "v": 0.475,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "2,11": {
+              "u": 0.461,
+              "v": 0.475,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "3,0": null,
+            "3,1": null,
+            "3,2": null,
+            "3,3": null,
+            "3,4": null,
+            "3,5": null,
+            "3,6": null,
+            "3,7": null,
+            "3,8": null,
+            "3,9": null,
+            "3,10": null,
+            "3,11": null,
+            "4,0": {
+              "u": 0.489,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,1": {
+              "u": 0.489,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,2": {
+              "u": 0.494,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,3": {
+              "u": 0.494,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,4": {
+              "u": 0.489,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,5": {
+              "u": 0.489,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,6": {
+              "u": 0.494,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,7": {
+              "u": 0.489,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,8": {
+              "u": 0.506,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,9": {
+              "u": 0.506,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,10": {
+              "u": 0.506,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,11": {
+              "u": 0.506,
+              "v": 0.352,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "tale.hedgehog.idle",
+        "move": "tale.hedgehog.walk",
+        "interact": "tale.hedgehog.peer"
+      }
+    },
+    {
+      "id": "tale.bear-cub",
+      "category": "groundCritter",
+      "names": {
+        "en": "Bear Cub",
+        "ru": "Медвежонок"
+      },
+      "regionLabels": {
+        "en": "Misty Tale · Tea & Juniper Twigs",
+        "ru": "Сказка в тумане · С кружкой чая"
+      },
+      "regions": [
+        "*"
+      ],
+      "seasons": [
+        "winter",
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "tags": [
+        "critter",
+        "walker"
+      ],
+      "sizeDip": [
+        82,
+        84
+      ],
+      "scaleRange": [
+        0.58,
+        0.62
+      ],
+      "genomeRanges": {
+        "sizeJitter": [
+          0.97,
+          1.03
+        ],
+        "tempoRange": [
+          0.95,
+          1.05
+        ]
+      },
+      "zLayer": 14,
+      "spawn": {
+        "count": 1,
+        "minPerMonitor": 1,
+        "maxPerMonitor": 1,
+        "surfaces": {
+          "taskbarTop": 1.0
+        },
+        "seasons": [
+          "winter",
+          "spring",
+          "summer",
+          "autumn"
+        ]
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 24.0,
+        "runSpeedDipS": 38.0,
+        "crossMonitors": true,
+        "canClimbWindowSides": false,
+        "allowedSurfaces": "taskbarGround"
+      },
+      "lifecycle": {
+        "stages": [
+          {
+            "id": "roaming",
+            "minSec": 18.0,
+            "behaviorsEnabled": [
+              "bear-look-at-screen",
+              "stroll-bear"
+            ],
+            "next": [
+              {
+                "to": "tea_setup",
+                "when": {
+                  "kind": "timer",
+                  "sec": 18.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "tea_setup",
+            "minSec": 2.45,
+            "behaviorsEnabled": [
+              "perform-tea-setup"
+            ],
+            "next": [
+              {
+                "to": "tea_hosting",
+                "when": {
+                  "kind": "timer",
+                  "sec": 2.45
+                }
+              }
+            ]
+          },
+          {
+            "id": "tea_hosting",
+            "minSec": 15.0,
+            "tagsAdd": [
+              "tea-host"
+            ],
+            "behaviorsEnabled": [
+              "sip-warm-tea"
+            ],
+            "next": [
+              {
+                "to": "tea_packup",
+                "when": {
+                  "kind": "timer",
+                  "sec": 15.0
+                }
+              }
+            ]
+          },
+          {
+            "id": "tea_packup",
+            "minSec": 2.45,
+            "tagsRemove": [
+              "tea-host"
+            ],
+            "behaviorsEnabled": [
+              "perform-tea-packup"
+            ],
+            "next": [
+              {
+                "to": "roaming",
+                "when": {
+                  "kind": "timer",
+                  "sec": 2.45
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "behaviors": [
+        {
+          "id": "perform-tea-setup",
+          "priority": 82,
+          "cooldownSec": 0.2,
+          "maxDurationSec": 3.0,
+          "interruptible": false,
+          "when": {
+            "kind": "stageIs",
+            "stage": "tea_setup"
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.bear.sit_and_light"
+          }
+        },
+        {
+          "id": "sip-warm-tea",
+          "priority": 80,
+          "cooldownSec": 16.0,
+          "maxDurationSec": 16.0,
+          "interruptible": true,
+          "when": {
+            "kind": "stageIs",
+            "stage": "tea_hosting"
+          },
+          "action": {
+            "kind": "restInPlace",
+            "clip": "tale.bear.tea",
+            "minSec": 14.6,
+            "maxSec": 15.0
+          }
+        },
+        {
+          "id": "perform-tea-packup",
+          "priority": 85,
+          "cooldownSec": 0.2,
+          "maxDurationSec": 3.0,
+          "interruptible": false,
+          "when": {
+            "kind": "stageIs",
+            "stage": "tea_packup"
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.bear.pack_and_stand"
+          }
+        },
+        {
+          "id": "bear-look-at-screen",
+          "priority": 55,
+          "cooldownSec": 14.0,
+          "maxDurationSec": 4.5,
+          "when": {
+            "kind": "any",
+            "items": [
+              {
+                "kind": "cursorWithin",
+                "radiusDip": 110.0
+              },
+              {
+                "kind": "chance",
+                "perSec": 0.045
+              }
+            ]
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.bear.look_screen"
+          }
+        },
+        {
+          "id": "stroll-bear",
+          "priority": 10,
+          "cooldownSec": 0.5,
+          "maxDurationSec": 26.0,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "patrol",
+            "pauseSec": 2.5
+          }
+        }
+      ],
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "tale_bear.png",
+        "frameWPx": 180,
+        "frameHPx": 180,
+        "pixelArt": false,
+        "headAnchors": {
+          "default": {
+            "u": 0.506,
+            "v": 0.266,
+            "scale": 0.8,
+            "rotDeg": -6.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.506,
+              "v": 0.266,
+              "scale": 0.8,
+              "rotDeg": -6.0
+            },
+            "1": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "2": {
+              "u": 0.439,
+              "v": 0.275,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "3": {
+              "u": 0.406,
+              "v": 0.369,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "4": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.504,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,1": {
+              "u": 0.505,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,2": {
+              "u": 0.5,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,3": {
+              "u": 0.504,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,4": {
+              "u": 0.504,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,5": {
+              "u": 0.504,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,6": {
+              "u": 0.505,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "0,7": {
+              "u": 0.503,
+              "v": 0.244,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "1,0": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,1": {
+              "u": 0.489,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,2": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,3": {
+              "u": 0.472,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,4": {
+              "u": 0.467,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,5": {
+              "u": 0.467,
+              "v": 0.283,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,6": {
+              "u": 0.511,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,7": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,8": {
+              "u": 0.511,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,9": {
+              "u": 0.478,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,10": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "1,11": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": -4.0
+            },
+            "2,0": {
+              "u": 0.439,
+              "v": 0.275,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,1": {
+              "u": 0.522,
+              "v": 0.331,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,2": {
+              "u": 0.478,
+              "v": 0.386,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,3": {
+              "u": 0.417,
+              "v": 0.386,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,4": {
+              "u": 0.406,
+              "v": 0.375,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,5": {
+              "u": 0.406,
+              "v": 0.375,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,6": {
+              "u": 0.406,
+              "v": 0.375,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,7": {
+              "u": 0.406,
+              "v": 0.375,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,8": {
+              "u": 0.417,
+              "v": 0.386,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,9": {
+              "u": 0.478,
+              "v": 0.386,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,10": {
+              "u": 0.522,
+              "v": 0.331,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "2,11": {
+              "u": 0.439,
+              "v": 0.275,
+              "scale": 0.78,
+              "rotDeg": 0.0
+            },
+            "3,0": {
+              "u": 0.406,
+              "v": 0.369,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,1": {
+              "u": 0.406,
+              "v": 0.369,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,2": {
+              "u": 0.4,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,3": {
+              "u": 0.4,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,4": {
+              "u": 0.394,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,5": {
+              "u": 0.394,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,6": {
+              "u": 0.406,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,7": {
+              "u": 0.406,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,8": {
+              "u": 0.4,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,9": {
+              "u": 0.4,
+              "v": 0.363,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,10": {
+              "u": 0.4,
+              "v": 0.369,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "3,11": {
+              "u": 0.372,
+              "v": 0.347,
+              "scale": 0.78,
+              "rotDeg": 6.0
+            },
+            "4,0": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,1": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,2": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,3": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,4": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,5": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,6": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,7": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,8": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,9": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,10": {
+              "u": 0.494,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            },
+            "4,11": {
+              "u": 0.5,
+              "v": 0.277,
+              "scale": 0.8,
+              "rotDeg": 0.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "tale.bear.idle",
+        "move": "tale.bear.walk",
+        "interact": "tale.bear.tea"
+      }
+    },
+    {
+      "id": "tale.white-horse",
+      "category": "groundCritter",
+      "names": {
+        "en": "White Horse in the Fog",
+        "ru": "Белая лошадь в тумане"
+      },
+      "regionLabels": {
+        "en": "Misty Tale · Ethereal Visitor",
+        "ru": "Сказка в тумане · Призрачный гость"
+      },
+      "regions": [
+        "*"
+      ],
+      "seasons": [
+        "winter",
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "tags": [
+        "critter",
+        "walker"
+      ],
+      "sizeDip": [
+        128,
+        96
+      ],
+      "scaleRange": [
+        0.64,
+        0.68
+      ],
+      "genomeRanges": {
+        "sizeJitter": [
+          0.98,
+          1.02
+        ],
+        "tempoRange": [
+          0.95,
+          1.05
+        ]
+      },
+      "zLayer": 12,
+      "spawn": {
+        "count": 1,
+        "minPerMonitor": 1,
+        "maxPerMonitor": 1,
+        "surfaces": {
+          "taskbarTop": 1.0
+        },
+        "seasons": [
+          "winter",
+          "spring",
+          "summer",
+          "autumn"
+        ]
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 44.0,
+        "runSpeedDipS": 60.0,
+        "crossMonitors": true,
+        "canClimbWindowSides": false,
+        "allowedSurfaces": "taskbarGround"
+      },
+      "behaviors": [
+        {
+          "id": "pause-in-mist",
+          "priority": 40,
+          "cooldownSec": 10.0,
+          "maxDurationSec": 6.5,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "restInPlace",
+            "clip": "tale.horse.idle",
+            "minSec": 3.5,
+            "maxSec": 6.0
+          }
+        },
+        {
+          "id": "walk-in-mist",
+          "priority": 10,
+          "cooldownSec": 0.5,
+          "maxDurationSec": 30.0,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "patrol",
+            "pauseSec": 4.0
+          }
+        }
+      ],
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "tale_horse.png",
+        "frameWPx": 224,
+        "frameHPx": 160,
+        "pixelArt": false,
+        "headAnchors": {
+          "default": {
+            "u": 0.763,
+            "v": 0.176,
+            "scale": 0.85,
+            "rotDeg": 0.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.763,
+              "v": 0.176,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1": {
+              "u": 0.701,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.729,
+              "v": 0.131,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,1": {
+              "u": 0.735,
+              "v": 0.143,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,2": {
+              "u": 0.738,
+              "v": 0.154,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,3": {
+              "u": 0.737,
+              "v": 0.154,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,4": {
+              "u": 0.742,
+              "v": 0.137,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,5": {
+              "u": 0.748,
+              "v": 0.131,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,6": {
+              "u": 0.75,
+              "v": 0.126,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,7": {
+              "u": 0.753,
+              "v": 0.131,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,8": {
+              "u": 0.753,
+              "v": 0.143,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,9": {
+              "u": 0.75,
+              "v": 0.126,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,10": {
+              "u": 0.747,
+              "v": 0.108,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "0,11": {
+              "u": 0.74,
+              "v": 0.085,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,0": {
+              "u": 0.701,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,1": {
+              "u": 0.696,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,2": {
+              "u": 0.705,
+              "v": 0.132,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,3": {
+              "u": 0.696,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,4": {
+              "u": 0.701,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,5": {
+              "u": 0.696,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,6": {
+              "u": 0.701,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,7": {
+              "u": 0.696,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,8": {
+              "u": 0.705,
+              "v": 0.132,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,9": {
+              "u": 0.696,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,10": {
+              "u": 0.701,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            },
+            "1,11": {
+              "u": 0.696,
+              "v": 0.118,
+              "scale": 0.85,
+              "rotDeg": 0.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "tale.horse.idle",
+        "move": "tale.horse.walk",
+        "interact": "tale.horse.idle"
+      }
+    },
+    {
+      "id": "tale.mist-owl",
+      "category": "bird",
+      "names": {
+        "en": "Mist Owl",
+        "ru": "Сова в тумане"
+      },
+      "regionLabels": {
+        "en": "Misty Tale · Flying Owl",
+        "ru": "Сказка в тумане · Летающая сова"
+      },
+      "regions": [
+        "*"
+      ],
+      "seasons": [
+        "winter",
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "tags": [
+        "bird",
+        "flocking",
+        "nocturnal",
+        "owl"
+      ],
+      "sizeDip": [
+        44,
+        44
+      ],
+      "scaleRange": [
+        0.44,
+        0.48
+      ],
+      "zLayer": 13,
+      "spawn": {
+        "count": 1,
+        "seasons": [
+          "winter",
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "timeOfDay": "any"
+      },
+      "locomotion": {
+        "kind": "percher",
+        "hopSpeedDipS": 38,
+        "flightSpeedDipS": 148,
+        "canClingVertical": false,
+        "affectedByWind": 0.3,
+        "groundGait": "walk",
+        "flightStyle": "flapGlide"
+      },
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "tale_owl.png",
+        "frameWPx": 224,
+        "frameHPx": 224,
+        "pixelArt": false,
+        "headAnchors": {
+          "default": {
+            "u": 0.504,
+            "v": 0.567,
+            "scale": 0.98,
+            "rotDeg": 0.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.504,
+              "v": 0.567,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "1": {
+              "u": 0.649,
+              "v": 0.427,
+              "scale": 1.27,
+              "rotDeg": 8.0
+            },
+            "2": {
+              "u": 0.513,
+              "v": 0.562,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "3": {
+              "u": 0.509,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "4": {
+              "u": 0.52,
+              "v": 0.564,
+              "scale": 0.96,
+              "rotDeg": 0.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.504,
+              "v": 0.567,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "0,1": {
+              "u": 0.491,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "0,2": {
+              "u": 0.518,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "0,3": {
+              "u": 0.509,
+              "v": 0.625,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "1,0": {
+              "u": 0.649,
+              "v": 0.427,
+              "scale": 1.27,
+              "rotDeg": 8.0
+            },
+            "1,1": {
+              "u": 0.649,
+              "v": 0.427,
+              "scale": 1.27,
+              "rotDeg": 8.0
+            },
+            "1,2": {
+              "u": 0.649,
+              "v": 0.427,
+              "scale": 1.27,
+              "rotDeg": 8.0
+            },
+            "1,3": {
+              "u": 0.649,
+              "v": 0.427,
+              "scale": 1.27,
+              "rotDeg": 8.0
+            },
+            "2,0": {
+              "u": 0.513,
+              "v": 0.562,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "2,1": {
+              "u": 0.554,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "2,2": {
+              "u": 0.513,
+              "v": 0.562,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "2,3": {
+              "u": 0.487,
+              "v": 0.562,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "3,0": {
+              "u": 0.509,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "3,1": {
+              "u": 0.509,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "3,2": {
+              "u": 0.509,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "3,3": {
+              "u": 0.504,
+              "v": 0.558,
+              "scale": 0.98,
+              "rotDeg": 0.0
+            },
+            "4,0": {
+              "u": 0.52,
+              "v": 0.564,
+              "scale": 0.96,
+              "rotDeg": 0.0
+            },
+            "4,1": {
+              "u": 0.531,
+              "v": 0.56,
+              "scale": 0.96,
+              "rotDeg": 0.0
+            },
+            "4,2": {
+              "u": 0.529,
+              "v": 0.564,
+              "scale": 0.96,
+              "rotDeg": 0.0
+            },
+            "4,3": {
+              "u": 0.519,
+              "v": 0.568,
+              "scale": 0.96,
+              "rotDeg": 0.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "tale.owl.idle",
+        "move": "tale.owl.hop",
+        "airborne": "tale.owl.fly",
+        "interact": "tale.owl.curious",
+        "burrow": "tale.owl.idle",
+        "sleep": "tale.owl.doze",
+        "react": "tale.owl.curious"
+      },
+      "behaviors": [
+        {
+          "id": "stare-at-monitor",
+          "priority": 45,
+          "cooldownSec": 55.0,
+          "maxDurationSec": 4.0,
+          "interruptible": true,
+          "when": {
+            "kind": "all",
+            "items": [
+              {
+                "kind": "idleFor",
+                "minSec": 1.2
+              },
+              {
+                "kind": "chance",
+                "perSec": 0.016
+              }
+            ]
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.owl.stare"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tale.big-filin",
+      "category": "groundCritter",
+      "names": {
+        "en": "Giant Shaggy Filin",
+        "ru": "Большой филин"
+      },
+      "regionLabels": {
+        "en": "Misty Tale · Giant Watcher",
+        "ru": "Сказка в тумане · Большой филин"
+      },
+      "regions": [
+        "*"
+      ],
+      "seasons": [
+        "winter",
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "tags": [
+        "critter",
+        "walker",
+        "owl",
+        "nocturnal"
+      ],
+      "sizeDip": [
+        110,
+        104
+      ],
+      "scaleRange": [
+        0.82,
+        0.86
+      ],
+      "genomeRanges": {
+        "sizeJitter": [
+          0.98,
+          1.02
+        ],
+        "tempoRange": [
+          0.95,
+          1.05
+        ]
+      },
+      "zLayer": 13,
+      "spawn": {
+        "count": 1,
+        "minPerMonitor": 1,
+        "maxPerMonitor": 1,
+        "surfaces": {
+          "taskbarTop": 1.0
+        },
+        "seasons": [
+          "winter",
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "positions": [
+          {
+            "xFraction": 0.62,
+            "facingRight": true
+          }
+        ]
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 54.0,
+        "runSpeedDipS": 72.0,
+        "crossMonitors": true,
+        "canClimbWindowSides": false,
+        "allowedSurfaces": "taskbarGround"
+      },
+      "behaviors": [
+        {
+          "id": "filin-hoot-spread-wings",
+          "priority": 65,
+          "cooldownSec": 14.0,
+          "maxDurationSec": 4.6,
+          "when": {
+            "kind": "any",
+            "items": [
+              {
+                "kind": "cursorWithin",
+                "radiusDip": 120.0
+              },
+              {
+                "kind": "chance",
+                "perSec": 0.045
+              }
+            ]
+          },
+          "action": {
+            "kind": "playClipInPlace",
+            "clip": "tale.big_filin.hoot_wings"
+          }
+        },
+        {
+          "id": "filin-heavy-stroll",
+          "priority": 10,
+          "cooldownSec": 0.5,
+          "maxDurationSec": 22.0,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "patrol",
+            "waypoints": {
+              "kind": "band",
+              "minFraction": 0.15,
+              "maxFraction": 0.85
+            },
+            "pauseSec": 3.5
+          }
+        }
+      ],
+      "visual": {
+        "kind": "spriteSheet",
+        "sheetPath": "tale_big_owl.png",
+        "frameWPx": 336,
+        "frameHPx": 224,
+        "pixelArt": false,
+        "headAnchors": {
+          "default": {
+            "u": 0.533,
+            "v": 0.54,
+            "scale": 0.86,
+            "rotDeg": 8.0
+          },
+          "byRow": {
+            "0": {
+              "u": 0.527,
+              "v": 0.504,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "1": {
+              "u": 0.504,
+              "v": 0.535,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "2": {
+              "u": 0.533,
+              "v": 0.54,
+              "scale": 0.86,
+              "rotDeg": 8.0
+            }
+          },
+          "byCell": {
+            "0,0": {
+              "u": 0.527,
+              "v": 0.504,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,1": {
+              "u": 0.525,
+              "v": 0.504,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,2": {
+              "u": 0.523,
+              "v": 0.508,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,3": {
+              "u": 0.521,
+              "v": 0.512,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "1,0": {
+              "u": 0.504,
+              "v": 0.535,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,1": {
+              "u": 0.508,
+              "v": 0.527,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,2": {
+              "u": 0.502,
+              "v": 0.491,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,3": {
+              "u": 0.493,
+              "v": 0.433,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,4": {
+              "u": 0.504,
+              "v": 0.433,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,5": {
+              "u": 0.502,
+              "v": 0.455,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,6": {
+              "u": 0.496,
+              "v": 0.473,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,7": {
+              "u": 0.498,
+              "v": 0.527,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,8": {
+              "u": 0.499,
+              "v": 0.531,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,9": {
+              "u": 0.498,
+              "v": 0.46,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,10": {
+              "u": 0.496,
+              "v": 0.433,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "1,11": {
+              "u": 0.496,
+              "v": 0.433,
+              "scale": 0.86,
+              "rotDeg": 6.0
+            },
+            "2,0": {
+              "u": 0.533,
+              "v": 0.54,
+              "scale": 0.86,
+              "rotDeg": 8.0
+            },
+            "2,1": {
+              "u": 0.522,
+              "v": 0.5,
+              "scale": 0.86,
+              "rotDeg": 12.0
+            },
+            "2,2": {
+              "u": 0.523,
+              "v": 0.495,
+              "scale": 0.86,
+              "rotDeg": 14.0
+            },
+            "2,3": {
+              "u": 0.528,
+              "v": 0.509,
+              "scale": 0.86,
+              "rotDeg": 15.0
+            },
+            "2,4": {
+              "u": 0.534,
+              "v": 0.518,
+              "scale": 0.86,
+              "rotDeg": 15.0
+            },
+            "2,5": {
+              "u": 0.523,
+              "v": 0.5,
+              "scale": 0.86,
+              "rotDeg": 14.0
+            },
+            "0,4": {
+              "u": 0.525,
+              "v": 0.512,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,5": {
+              "u": 0.523,
+              "v": 0.508,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,6": {
+              "u": 0.522,
+              "v": 0.504,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,7": {
+              "u": 0.522,
+              "v": 0.499,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,8": {
+              "u": 0.522,
+              "v": 0.499,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,9": {
+              "u": 0.523,
+              "v": 0.512,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,10": {
+              "u": 0.523,
+              "v": 0.521,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            },
+            "0,11": {
+              "u": 0.527,
+              "v": 0.512,
+              "scale": 0.86,
+              "rotDeg": 7.0
+            }
+          }
+        }
+      },
+      "animMap": {
+        "idle": "tale.big_filin.idle",
+        "move": "tale.big_filin.walk",
+        "interact": "tale.big_filin.hoot_wings"
+      }
+    }
+  ]
+}

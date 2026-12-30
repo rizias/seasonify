@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 3,
+  "packId": "village-builders",
+  "kind": "world",
+  "version": "3.0.0",
+  "names": {
+    "en": "Hearthwood Builders",
+    "ru": "Строители Тёплой Рощи"
+  },
+  "tags": [
+    {
+      "id": "house",
+      "descriptions": {
+        "en": "house",
+        "ru": "Дом"
+      }
+    },
+    {
+      "id": "log",
+      "descriptions": {
+        "en": "log",
+        "ru": "Бревно"
+      }
+    },
+    {
+      "id": "stone",
+      "descriptions": {
+        "en": "stone",
+        "ru": "Камень"
+      }
+    }
+  ],
+  "particles": [
+    {
+      "id": "village.smoke",
+      "shape": {
+        "kind": "dot"
+      },
+      "sizeDip": [
+        3,
+        6
+      ],
+      "colors": [
+        "#E1E0D9",
+        "#9B9990"
+      ],
+      "alpha": [
+        0.5,
+        0.8
+      ],
+      "velocityYDipS": [
+        -22,
+        -15
+      ],
+      "lifetimeSec": [
+        1.5,
+        3
+      ],
+      "fadeOutSec": 1.2,
+      "windFactor": 0.2
+    }
+  ],
+  "blueprints": [
+    {
+      "id": "village.cottage",
+      "cascade": true,
+      "parts": [
+        {"id":"foundation-1","acceptsTags":["stone"],"socket":{"offsetDip":[-28,-2]},"strength":1600,"required":true},
+        {"id":"foundation-2","acceptsTags":["stone"],"socket":{"offsetDip":[-20,-2]},"strength":1600,"required":true},
+        {"id":"foundation-3","acceptsTags":["stone"],"socket":{"offsetDip":[-12,-2]},"strength":1600,"required":true},
+        {"id":"foundation-4","acceptsTags":["stone"],"socket":{"offsetDip":[-4,-2]},"strength":1600,"required":true},
+        {"id":"foundation-5","acceptsTags":["stone"],"socket":{"offsetDip":[4,-2]},"strength":1600,"required":true},
+        {"id":"foundation-6","acceptsTags":["stone"],"socket":{"offsetDip":[12,-2]},"strength":1600,"required":true},
+        {"id":"foundation-7","acceptsTags":["stone"],"socket":{"offsetDip":[20,-2]},"strength":1600,"required":true},
+        {"id":"foundation-8","acceptsTags":["stone"],"socket":{"offsetDip":[28,-2]},"strength":1600,"required":true},
+        {"id":"walls-1","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-28,-6]},"strength":1100,"required":true},
+        {"id":"walls-2","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-20,-6]},"strength":1100,"required":true},
+        {"id":"walls-3","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-12,-6]},"strength":1100,"required":true},
+        {"id":"walls-4","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-4,-6]},"strength":1100,"required":true},
+        {"id":"walls-5","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[4,-6]},"strength":1100,"required":true},
+        {"id":"walls-6","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[12,-6]},"strength":1100,"required":true},
+        {"id":"walls-7","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[20,-6]},"strength":1100,"required":true},
+        {"id":"walls-8","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[28,-6]},"strength":1100,"required":true},
+        {"id":"walls-9","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-28,-10]},"strength":1100,"required":true},
+        {"id":"walls-10","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-20,-10]},"strength":1100,"required":true},
+        {"id":"walls-11","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-12,-10]},"strength":1100,"required":true},
+        {"id":"walls-12","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[-4,-10]},"strength":1100,"required":true},
+        {"id":"walls-13","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[4,-10]},"strength":1100,"required":true},
+        {"id":"walls-14","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[12,-10]},"strength":1100,"required":true},
+        {"id":"walls-15","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[20,-10]},"strength":1100,"required":true},
+        {"id":"walls-16","acceptsTags":["log"],"parent":"foundation-8","socket":{"offsetDip":[28,-10]},"strength":1100,"required":true},
+        {"id":"roof-1","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[-20,-14]},"strength":800,"required":true},
+        {"id":"roof-2","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[-12,-14]},"strength":800,"required":true},
+        {"id":"roof-3","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[-4,-14]},"strength":800,"required":true},
+        {"id":"roof-4","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[4,-14]},"strength":800,"required":true},
+        {"id":"roof-5","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[12,-14]},"strength":800,"required":true},
+        {"id":"roof-6","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[20,-14]},"strength":800,"required":true},
+        {"id":"roof-7","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[-12,-18]},"strength":800,"required":true},
+        {"id":"roof-8","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[-4,-18]},"strength":800,"required":true},
+        {"id":"roof-9","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[4,-18]},"strength":800,"required":true},
+        {"id":"roof-10","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[12,-18]},"strength":800,"required":true},
+        {"id":"roof-11","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[-4,-22]},"strength":800,"required":true},
+        {"id":"roof-12","acceptsTags":["log"],"parent":"walls-16","socket":{"offsetDip":[4,-22]},"strength":800,"required":true},
+        {"id":"chimney-1","acceptsTags":["stone"],"parent":"roof-12","socket":{"offsetDip":[12,-22]},"strength":320,"required":true},
+        {"id":"chimney-2","acceptsTags":["stone"],"parent":"roof-12","socket":{"offsetDip":[12,-26]},"strength":320,"required":true},
+        {"id":"chimney-3","acceptsTags":["stone"],"parent":"roof-12","socket":{"offsetDip":[12,-30]},"strength":320,"required":true},
+        {"id":"chimney-4","acceptsTags":["stone"],"parent":"roof-12","socket":{"offsetDip":[12,-34]},"strength":320,"required":true}
+      ]
+    }
+  ],
+  "rigs": [
+    {
+      "id": "village.house-rig",
+      "defaultPalette": {
+        "body": "#52342D",
+        "light": "#FFDB93"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -32,
+                  -1
+                ],
+                [
+                  32,
+                  -1
+                ],
+                [
+                  32,
+                  0
+                ],
+                [
+                  -32,
+                  0
+                ]
+              ],
+              "colorSlot": "body"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village.builder-rig",
+      "defaultPalette": {
+        "body": "#73503A",
+        "light": "#FFDB93"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -4,
+                  -10
+                ],
+                [
+                  4,
+                  -10
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  -4,
+                  0
+                ]
+              ],
+              "colorSlot": "body"
+            },
+            {
+              "shape": "ellipse",
+              "cx": 0,
+              "cy": -13,
+              "rx": 4,
+              "ry": 4,
+              "colorSlot": "light"
+            },
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -6,
+                  -16
+                ],
+                [
+                  6,
+                  -16
+                ],
+                [
+                  6,
+                  -14
+                ],
+                [
+                  -6,
+                  -14
+                ]
+              ],
+              "colorSlot": "body"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village.log-rig",
+      "defaultPalette": {
+        "body": "#A26235",
+        "light": "#FFDB93"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  -4,
+                  2
+                ]
+              ],
+              "colorSlot": "body"
+            },
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -0.4
+                ],
+                [
+                  -3,
+                  -0.4
+                ]
+              ],
+              "colorSlot": "light"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village.stone-rig",
+      "defaultPalette": {
+        "body": "#6E7382",
+        "light": "#FFDB93"
+      },
+      "bones": [
+        {
+          "name": "root",
+          "shapes": [
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  -4,
+                  2
+                ]
+              ],
+              "colorSlot": "body"
+            },
+            {
+              "shape": "polygon",
+              "pts": [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  2,
+                  -1.5
+                ],
+                [
+                  -3,
+                  -1.5
+                ]
+              ],
+              "colorSlot": "light"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "village.house",
+      "names": {
+        "en": "Hearthwood Cottage",
+        "ru": "Дом с очагом"
+      },
+      "category": "structure",
+      "sizeDip": [
+        64,
+        36
+      ],
+      "tags": [
+        "house"
+      ],
+      "spawn": {
+        "count": 1,
+        "surfaces": {
+          "taskbarTop": 1,
+          "windowTop": 1
+        },
+        "windowLayout": {
+          "minWidthDip": 160,
+          "minHeadroomDip": 56,
+          "offsetYDip": 0,
+          "groundOnEmptyDesktop": true
+        },
+        "positions": [
+          {
+            "xFraction": 0.5,
+            "facingRight": true
+          }
+        ]
+      },
+      "locomotion": {
+        "kind": "staticAnchored",
+        "anchor": "anyLedgeOrGround",
+        "stableWindowPin": true
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "village.house-rig"
+      },
+      "flags": {
+        "persistent": true
+      },
+      "blueprint": "village.cottage",
+      "lifecycle": {
+        "stages": [
+          {
+            "id": "foundation",
+            "next": [
+              {
+                "to": "walls",
+                "when": {
+                  "kind": "not",
+                  "inner": {
+                    "kind": "assemblyBelow",
+                    "count": 8
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "walls",
+            "next": [
+              {
+                "to": "foundation",
+                "when": {
+                  "kind": "assemblyBelow",
+                  "count": 8
+                }
+              },
+              {
+                "to": "roof",
+                "when": {
+                  "kind": "not",
+                  "inner": {
+                    "kind": "assemblyBelow",
+                    "count": 24
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "roof",
+            "next": [
+              {
+                "to": "walls",
+                "when": {
+                  "kind": "assemblyBelow",
+                  "count": 24
+                }
+              },
+              {
+                "to": "chimney",
+                "when": {
+                  "kind": "not",
+                  "inner": {
+                    "kind": "assemblyBelow",
+                    "count": 36
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "chimney",
+            "next": [
+              {
+                "to": "roof",
+                "when": {
+                  "kind": "assemblyBelow",
+                  "count": 36
+                }
+              },
+              {
+                "to": "done",
+                "when": {
+                  "kind": "assemblyComplete"
+                }
+              }
+            ]
+          },
+          {
+            "id": "done",
+            "next": [
+              {
+                "to": "chimney",
+                "when": {
+                  "kind": "assemblyBelow",
+                  "count": 40
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "sockets": [
+        {
+          "id": "flue",
+          "kind": "custom",
+          "customTag": "smoke",
+          "offsetDip": [
+            12,
+            -36
+          ]
+        }
+      ],
+      "emitters": [
+        {
+          "particle": "village.smoke",
+          "fromSocket": "flue",
+          "ratePerSec": 5,
+          "when": {
+            "kind": "stageIs",
+            "stage": "done"
+          }
+        }
+      ]
+    },
+    {
+      "id": "village.builder",
+      "names": {
+        "en": "Builder",
+        "ru": "Строитель"
+      },
+      "category": "groundCritter",
+      "sizeDip": [
+        12,
+        17
+      ],
+      "tags": [],
+      "spawn": {
+        "count": 2,
+        "surfaces": {
+          "taskbarTop": 1
+        }
+      },
+      "locomotion": {
+        "kind": "walker",
+        "walkSpeedDipS": 68,
+        "runSpeedDipS": 160
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "village.builder-rig"
+      },
+      "sockets": [
+        {
+          "id": "arms",
+          "kind": "carry",
+          "offsetDip": [
+            5,
+            -7
+          ]
+        }
+      ],
+      "behaviors": [
+        {
+          "id": "deliver",
+          "priority": 50,
+          "cooldownSec": 0.2,
+          "maxDurationSec": 60,
+          "when": {
+            "kind": "always"
+          },
+          "action": {
+            "kind": "deliverPart",
+            "partTags": [
+              "log",
+              "stone"
+            ],
+            "toBlueprintTag": "house",
+            "maxTravelSec": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "village.log",
+      "names": {
+        "en": "Log",
+        "ru": "Бревно"
+      },
+      "category": "part",
+      "sizeDip": [
+        8,
+        4
+      ],
+      "tags": [
+        "log"
+      ],
+      "spawn": {
+        "count": 28,
+        "enter": {
+          "kind": "offscreenEdge"
+        },
+        "surfaces": {
+          "taskbarTop": 1
+        }
+      },
+      "locomotion": {
+        "kind": "ballistic",
+        "gravityDipS2": 520,
+        "restOnSurface": true
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "village.log-rig"
+      }
+    },
+    {
+      "id": "village.stone",
+      "names": {
+        "en": "Stone",
+        "ru": "Камень"
+      },
+      "category": "part",
+      "sizeDip": [
+        8,
+        4
+      ],
+      "tags": [
+        "stone"
+      ],
+      "spawn": {
+        "count": 12,
+        "enter": {
+          "kind": "offscreenEdge"
+        },
+        "surfaces": {
+          "taskbarTop": 1
+        }
+      },
+      "locomotion": {
+        "kind": "ballistic",
+        "gravityDipS2": 520,
+        "restOnSurface": true
+      },
+      "visual": {
+        "kind": "proceduralRig",
+        "rigId": "village.stone-rig"
+      }
+    }
+  ]
+}

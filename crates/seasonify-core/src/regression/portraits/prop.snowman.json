@@ -1,0 +1,14 @@
+{
+  "speciesId": "prop.snowman",
+  "canvasSizePx": [128, 128],
+  "dpi": 156,
+  "anchorPx": [64.0, 108.0],
+  "scale": 1.0,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "one-ball-base", "stackedBalls": 1, "leftArm": false, "rightArm": false, "carrot": false, "hasHat": false, "wavePhase": 0.0, "rollAngle": 0.0 },
+    { "phase": 1, "label": "two-balls-torso", "stackedBalls": 2, "leftArm": false, "rightArm": false, "carrot": false, "hasHat": false, "wavePhase": 0.0, "rollAngle": 0.6 },
+    { "phase": 2, "label": "three-balls-bare", "stackedBalls": 3, "leftArm": false, "rightArm": false, "carrot": false, "hasHat": false, "wavePhase": 0.0, "rollAngle": 1.2 },
+    { "phase": 3, "label": "complete-waving", "stackedBalls": 3, "leftArm": true, "rightArm": true, "carrot": true, "hasHat": true, "wavePhase": 1.2, "rollAngle": 0.4 }
+  ]
+}

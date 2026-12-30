@@ -1,0 +1,14 @@
+{
+  "speciesId": "pet.corgi-dog",
+  "canvasSizePx": [128, 128],
+  "dpi": 96,
+  "anchorPx": [60.0, 92.0],
+  "scale": 1.8,
+  "facingRight": true,
+  "phases": [
+    { "phase": 0, "label": "standing-calm", "walkPhase": 0.0, "tailWag": 0.0, "happy": false },
+    { "phase": 1, "label": "trotting-stride-a", "walkPhase": 1.4, "tailWag": 0.4, "happy": false },
+    { "phase": 2, "label": "trotting-happy", "walkPhase": 4.5, "tailWag": 1.1, "happy": true },
+    { "phase": 3, "label": "happy-wagging", "walkPhase": 0.2, "tailWag": 0.16, "happy": true }
+  ]
+}

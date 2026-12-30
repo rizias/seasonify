@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+node ./scripts/gitleaks-if-present.mjs --staged
+node ./scripts/verify-invariants.mjs
+node ./scripts/check-code-hygiene.mjs
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
