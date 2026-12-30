@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+## [0.1.0] — 2026-12-30
+
 ### Added
 
 - Portable 60 Hz Windows 10/11 desktop overlay with a built-in tray control panel.
